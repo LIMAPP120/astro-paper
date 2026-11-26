@@ -9,7 +9,7 @@ pubDatetime: 2026-11-25T10:00:00Z
 <details>
 <summary>Sources & Reading Time</summary>
 
-- **Source:** Ministry of Education (MOE) — *Full Subject-Based Banding* and *Singapore-Cambridge Secondary Education Certificate (SEC)* pages; MOE — *Post-Secondary Admission* (polytechnic ELR2B2 and JC L1R4 criteria); Chung Cheng High School (Yishun) — *Student Handbook* (subject offering and SBB promotion criteria); MOE press materials on the 2027 SEC rollout and the 2028 post-secondary intake.
+- **Source:** [Ministry of Education (MOE) — Full Subject-Based Banding](https://www.moe.gov.sg/microsites/full-sbb); [MOE — Singapore-Cambridge Secondary Education Certificate (SEC)](https://www.moe.gov.sg/secondary/sec); [MOE — Post-Secondary Admission](https://www.moe.gov.sg/post-secondary/admissions); Chung Cheng High School (Yishun) — _Student Handbook_; [MOE press materials on the 2027 SEC rollout](https://www.moe.gov.sg/news/press-releases).
 - **Reading time:** ~7 min
 - **Who this is for:** Parents and P6 students who have just received PSLE results and are trying to work out what G1/G2/G3 means for the next four years.
 
@@ -20,11 +20,12 @@ pubDatetime: 2026-11-25T10:00:00Z
 ---
 
 <a id="english"></a>
+
 ## English
 
 ### The 30-second answer
 
-**ELR2B2 is just a five-subject sum.** EL = English. R1 and R2 = two subjects *relevant* to the diploma course. B1 and B2 = your two *best* remaining subjects. **For polytechnic entry from 2028, four of those five subjects must be taken at G3, and only one may be at G2** — typically the B2 slot. **For JC entry, all five subjects in the L1R4 sum must be G3; a G2 grade cannot be counted at all.**
+**ELR2B2 is just a five-subject sum.** EL = English. R1 and R2 = two subjects _relevant_ to the diploma course. B1 and B2 = your two _best_ remaining subjects. **For polytechnic entry from 2028, four of those five subjects must be taken at G3, and only one may be at G2** — typically the B2 slot. **For JC entry, all five subjects in the L1R4 sum must be G3; a G2 grade cannot be counted at all.**
 
 So the practical message for a child who starts Secondary 1 mostly on G2 is simple: **the G2 start is not a ceiling — but the climb to G3 has to happen early, because the school's promotion window closes at the end of Secondary 2.**
 
@@ -34,16 +35,17 @@ So the practical message for a child who starts Secondary 1 mostly on G2 is simp
 
 From 2027, the GCE O-Level and N(A)/N(T)-Level are replaced by a single certificate, the **Singapore-Cambridge Secondary Education Certificate (SEC)**. Every subject is taken at one of three levels and graded **1–6** (lower is better).
 
-| Level | Equivalent to the old | Standard |
-|-------|----------------------|----------|
-| **G1** | N(T)-Level | Foundation |
-| **G2** | N(A)-Level | Middle tier — content and grading unchanged from N(A) |
-| **G3** | O-Level | Most demanding |
+| Level  | Equivalent to the old | Standard                                              |
+| ------ | --------------------- | ----------------------------------------------------- |
+| **G1** | N(T)-Level            | Foundation                                            |
+| **G2** | N(A)-Level            | Middle tier — content and grading unchanged from N(A) |
+| **G3** | O-Level               | Most demanding                                        |
 
 **What did not change:** the difficulty and grading of a G2 subject. It is still pegged to the old N(A) standard and still graded 1–6. Nobody has made G2 harder.
 
 **What did change:**
-- **One certificate, not two.** Your child receives one SEC listing each subject *and the level it was taken at*.
+
+- **One certificate, not two.** Your child receives one SEC listing each subject _and the level it was taken at_.
 - **Mixed levels are normal.** A student can take some subjects at G3 and others at G2 or G1 — but never the same subject at two levels.
 - **One exam season.** SEC papers sit mainly October–November, results in **January**.
 - **Admission rules were rewritten** for the 2028 polytechnic and JC intakes — this is the part that matters most.
@@ -54,15 +56,15 @@ From 2027, the GCE O-Level and N(A)/N(T)-Level are replaced by a single certific
 
 ELR2B2 is an **aggregate of five subject grades** used for polytechnic diploma admission. Lower total = better.
 
-| Slot | Stands for | Level required from 2028 |
-|------|-----------|--------------------------|
-| **EL** | English Language | **G3** |
-| **R1** | Relevant subject 1 (depends on the course) | **G3** |
-| **R2** | Relevant subject 2 (depends on the course) | **G3** |
-| **B1** | Best remaining subject | **G3** |
-| **B2** | Second-best remaining subject | **G2 is allowed here** |
+| Slot   | Stands for                                 | Level required from 2028 |
+| ------ | ------------------------------------------ | ------------------------ |
+| **EL** | English Language                           | **G3**                   |
+| **R1** | Relevant subject 1 (depends on the course) | **G3**                   |
+| **R2** | Relevant subject 2 (depends on the course) | **G3**                   |
+| **B1** | Best remaining subject                     | **G3**                   |
+| **B2** | Second-best remaining subject              | **G2 is allowed here**   |
 
-That is where **"4 G3 + 1 G2"** comes from — it is not five fixed subjects, it is five *slots*.
+That is where **"4 G3 + 1 G2"** comes from — it is not five fixed subjects, it is five _slots_.
 
 **Three things parents usually get wrong here:**
 
@@ -72,13 +74,13 @@ That is where **"4 G3 + 1 G2"** comes from — it is not five fixed subjects, it
 
 **Illustrative worked example** (a made-up Sec 4 profile, not a prediction):
 
-| Subject | Level | Grade |
-|---------|-------|-------|
-| English | G3 | 3 |
-| Geography | G3 | 4 |
-| Chinese | G3 | 2 |
-| Mathematics | G3 | 4 |
-| Combined Science | **G2** | 3 |
+| Subject          | Level  | Grade |
+| ---------------- | ------ | ----- |
+| English          | G3     | 3     |
+| Geography        | G3     | 4     |
+| Chinese          | G3     | 2     |
+| Mathematics      | G3     | 4     |
+| Combined Science | **G2** | 3     |
 
 For a course where Geography is R1 and Chinese is R2:
 **EL 3 + R1 4 + R2 2 + B1 4 + B2 3 = 16 points.**
@@ -90,15 +92,15 @@ Four G3 subjects, one G2 subject in the B2 slot — and the profile is valid.
 
 ### 🎓 Part 3: Polytechnic vs JC — the difference is stark
 
-| | **Polytechnic (ELR2B2)** | **Junior College (L1R4)** |
-|---|---|---|
-| Subjects needed | 5 | 5 (L1 + R1–R4) |
-| Level requirement | **4 × G3 + 1 × G2** | **All 5 must be G3** |
-| English | Must be G3 | Must be G3 English **or** G3 Higher Mother Tongue |
-| Can a G2 grade count? | **Yes — one slot only** | **No — not in any slot** |
-| Realistic for an all-G2 student? | **No** | **No** |
+|                                  | **Polytechnic (ELR2B2)** | **Junior College (L1R4)**                         |
+| -------------------------------- | ------------------------ | ------------------------------------------------- |
+| Subjects needed                  | 5                        | 5 (L1 + R1–R4)                                    |
+| Level requirement                | **4 × G3 + 1 × G2**      | **All 5 must be G3**                              |
+| English                          | Must be G3               | Must be G3 English **or** G3 Higher Mother Tongue |
+| Can a G2 grade count?            | **Yes — one slot only**  | **No — not in any slot**                          |
+| Realistic for an all-G2 student? | **No**                   | **No**                                            |
 
-**The blunt summary:** a G2 student with a *predominantly G3 profile* can get into a polytechnic. A student taking **mostly or all G2 subjects will not meet the polytechnic aggregate requirement** — because four G3 subjects are still needed. And a student with **only G2 subjects cannot form a valid JC aggregate at all**, because the JC sum is built entirely on G3 grades.
+**The blunt summary:** a G2 student with a _predominantly G3 profile_ can get into a polytechnic. A student taking **mostly or all G2 subjects will not meet the polytechnic aggregate requirement** — because four G3 subjects are still needed. And a student with **only G2 subjects cannot form a valid JC aggregate at all**, because the JC sum is built entirely on G3 grades.
 
 The SEC system gives G2 students **more recognised polytechnic pathways than the old N(A) route did**. It does **not** open the JC door by itself.
 
@@ -112,12 +114,12 @@ This is the case parents ask about most, so let's walk it through properly.
 
 **Step 2 — Estimate starting subject levels.** A total in this band usually means the **default starting level is G2** for most subjects, with stronger individual subjects taken higher.
 
-| Subject | PSLE AL | Likely Sec 1 starting level | Why |
-|---------|---------|------------------------------|-----|
-| **Chinese** | **2** | **G3** | AL5 or better in a subject typically qualifies for G3 from the start. |
-| Mathematics | 6 | **G2** | AL6 generally does not meet the G3 threshold. |
-| Science | 6 | **G2** | Same reasoning. |
-| English | 7 | **G2** | Default level for this total band. |
+| Subject     | PSLE AL | Likely Sec 1 starting level | Why                                                                   |
+| ----------- | ------- | --------------------------- | --------------------------------------------------------------------- |
+| **Chinese** | **2**   | **G3**                      | AL5 or better in a subject typically qualifies for G3 from the start. |
+| Mathematics | 6       | **G2**                      | AL6 generally does not meet the G3 threshold.                         |
+| Science     | 6       | **G2**                      | Same reasoning.                                                       |
+| English     | 7       | **G2**                      | Default level for this total band.                                    |
 
 So the likely Sec 1 profile is **1 × G3 (Chinese) + 3 × G2 (English, Maths, Science)**. The school confirms the final combination at posting.
 
@@ -135,13 +137,13 @@ The school's handbook does **not** show a standard G2 → G3 pathway at the end 
 
 **A realistic four-year timeline**
 
-| When | What to focus on |
-|------|------------------|
-| **Sec 1** | Aim **≥75%** in English, Maths and Science at G2. This is the single most important year for unlocking G3. |
-| **End Sec 1** | First promotion window — any subject at ≥75% can move to G3 in Sec 2. |
-| **Sec 2** | Consolidate promoted subjects; push remaining G2 subjects to ≥75%. Start a Humanities subject at G3 if offered. |
-| **End Sec 2** | **Second and last standard promotion window.** Target: four subjects at G3. |
-| **Sec 3–4** | Hold the levels, build the fifth (B2) subject, sit the SEC in Oct–Nov, results in January. |
+| When          | What to focus on                                                                                                |
+| ------------- | --------------------------------------------------------------------------------------------------------------- |
+| **Sec 1**     | Aim **≥75%** in English, Maths and Science at G2. This is the single most important year for unlocking G3.      |
+| **End Sec 1** | First promotion window — any subject at ≥75% can move to G3 in Sec 2.                                           |
+| **Sec 2**     | Consolidate promoted subjects; push remaining G2 subjects to ≥75%. Start a Humanities subject at G3 if offered. |
+| **End Sec 2** | **Second and last standard promotion window.** Target: four subjects at G3.                                     |
+| **Sec 3–4**   | Hold the levels, build the fifth (B2) subject, sit the SEC in Oct–Nov, results in January.                      |
 
 ---
 
@@ -153,10 +155,10 @@ G3 Mathematics (**K310**) is the old O-Level **Elementary Mathematics**. G3 Addi
 **2. G3 Science does NOT force Pure Science.**
 Two legitimate G3 routes exist:
 
-| Route | What it is | Codes (examples) |
-|-------|-----------|------------------|
-| **G3 Combined Science** | One double-science subject covering **two** of the three sciences | K326, K327, K328 |
-| **G3 Pure Science** | One science taken in greater depth | K323 (Physics), K324 (Chemistry), K325 (Biology) |
+| Route                   | What it is                                                        | Codes (examples)                                 |
+| ----------------------- | ----------------------------------------------------------------- | ------------------------------------------------ |
+| **G3 Combined Science** | One double-science subject covering **two** of the three sciences | K326, K327, K328                                 |
+| **G3 Pure Science**     | One science taken in greater depth                                | K323 (Physics), K324 (Chemistry), K325 (Biology) |
 
 **G3 Combined Science fully satisfies the G3 requirement** for a polytechnic aggregate. Pure Science is optional, and mainly matters for students eyeing JC or specific university courses.
 
@@ -170,14 +172,14 @@ You do not have to deliberately keep a subject at G2. If all five subjects are G
 
 ### ❌ Part 6: Myths vs facts
 
-| Myth | Fact |
-|------|------|
-| "G2 is the new N(A), so it's a weaker qualification." | G2 *is* the N(A) standard — unchanged content, unchanged 1–6 grading. What changed is the certificate and the admission rules. |
-| "A G2 student can't go to poly." | They can — with **4 G3 + 1 G2**. They cannot with a mostly-G2 load. |
-| "A G2 student can go to JC if grades are good." | Not with G2 grades. **Every subject in L1R4 must be G3.** |
-| "You can promote to G3 any time." | MOE allows flexibility beyond Sec 1, but **schools decide**. At this school the documented windows are **end of Sec 1 and end of Sec 2**. |
-| "G3 Maths means taking A-Math." | No. Two separate subjects, two separate codes. |
-| "G3 Science means Pure Science." | No. **Combined Science at G3** is sufficient. |
+| Myth                                                  | Fact                                                                                                                                      |
+| ----------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| "G2 is the new N(A), so it's a weaker qualification." | G2 _is_ the N(A) standard — unchanged content, unchanged 1–6 grading. What changed is the certificate and the admission rules.            |
+| "A G2 student can't go to poly."                      | They can — with **4 G3 + 1 G2**. They cannot with a mostly-G2 load.                                                                       |
+| "A G2 student can go to JC if grades are good."       | Not with G2 grades. **Every subject in L1R4 must be G3.**                                                                                 |
+| "You can promote to G3 any time."                     | MOE allows flexibility beyond Sec 1, but **schools decide**. At this school the documented windows are **end of Sec 1 and end of Sec 2**. |
+| "G3 Maths means taking A-Math."                       | No. Two separate subjects, two separate codes.                                                                                            |
+| "G3 Science means Pure Science."                      | No. **Combined Science at G3** is sufficient.                                                                                             |
 
 ---
 
@@ -188,7 +190,7 @@ You do not have to deliberately keep a subject at G2. If all five subjects are G
 3. **Ask which Humanities subjects** are offered, and from when they can be taken at G3.
 4. **Ask for the school's written SBB promotion criteria** — get the 75% benchmark and the exact windows in writing.
 5. **Set the Sec 1 target now**: ≥75% in English, Maths and Science. That is the whole game.
-6. **Identify the target course's ELR2B2 type** (A/B/C) and its relevant-subject list *before* choosing Sec 3 combinations.
+6. **Identify the target course's ELR2B2 type** (A/B/C) and its relevant-subject list _before_ choosing Sec 3 combinations.
 7. **Do not choose subjects by difficulty alone** — choose the combination that fills EL, R1, R2, B1 and B2 for the widest set of courses your child might want.
 
 ---
@@ -204,6 +206,7 @@ You do not have to deliberately keep a subject at G2. If all five subjects are G
 ---
 
 <a id="chinese"></a>
+
 ## 中文
 
 ### 30秒答案
@@ -218,15 +221,16 @@ You do not have to deliberately keep a subject at G2. If all five subjects are G
 
 从2027年起，GCE O 水准与 N(A)/N(T) 水准由单一证书取代：**新加坡—剑桥中学教育证书（SEC）**。每个科目在三个水平之一修读，成绩以 **1–6** 计（数字越小越好）。
 
-| 水平 | 等同旧制 | 程度 |
-|------|----------|------|
-| **G1** | N(T) 水准 | 基础 |
+| 水平   | 等同旧制  | 程度                               |
+| ------ | --------- | ---------------------------------- |
+| **G1** | N(T) 水准 | 基础                               |
 | **G2** | N(A) 水准 | 中间层——内容与评分与 N(A) 完全相同 |
-| **G3** | O 水准 | 要求最高 |
+| **G3** | O 水准    | 要求最高                           |
 
 **没有改变的是：** G2 科目的难度与评分。它仍以旧 N(A) 标准为基准，仍以 1–6 评分。没有人把 G2 变难。
 
 **改变了的是：**
+
 - **一张证书，不是两张。** 孩子收到一张 SEC，列出每一科**以及该科所修的水平**。
 - **混合水平是常态。** 学生可以部分科目修 G3、部分修 G2 或 G1——但同一科目不能同时修两个水平。
 - **统一考试季。** SEC 笔试主要在 10 月至 11 月，成绩在**次年 1 月**公布。
@@ -238,13 +242,13 @@ You do not have to deliberately keep a subject at G2. If all five subjects are G
 
 ELR2B2 是用于理工学院文凭入学的**五科成绩积分**。总分越低越好。
 
-| 位置 | 含义 | 2028年起所需水平 |
-|------|------|------------------|
-| **EL** | 英文 | **G3** |
-| **R1** | 相关科目一（视课程而定） | **G3** |
-| **R2** | 相关科目二（视课程而定） | **G3** |
-| **B1** | 其余科目中最好的第一科 | **G3** |
-| **B2** | 其余科目中最好的第二科 | **可以是 G2** |
+| 位置   | 含义                     | 2028年起所需水平 |
+| ------ | ------------------------ | ---------------- |
+| **EL** | 英文                     | **G3**           |
+| **R1** | 相关科目一（视课程而定） | **G3**           |
+| **R2** | 相关科目二（视课程而定） | **G3**           |
+| **B1** | 其余科目中最好的第一科   | **G3**           |
+| **B2** | 其余科目中最好的第二科   | **可以是 G2**    |
 
 这就是 **“4 个 G3 ＋ 1 个 G2”** 的来源——它不是五个固定的科目，而是五个**位置**。
 
@@ -256,13 +260,13 @@ ELR2B2 是用于理工学院文凭入学的**五科成绩积分**。总分越低
 
 **积分示例**（虚构的中四成绩组合，不是预测）：
 
-| 科目 | 水平 | 等级 |
-|------|------|------|
-| 英文 | G3 | 3 |
-| 地理 | G3 | 4 |
-| 华文 | G3 | 2 |
-| 数学 | G3 | 4 |
-| 综合科学 | **G2** | 3 |
+| 科目     | 水平   | 等级 |
+| -------- | ------ | ---- |
+| 英文     | G3     | 3    |
+| 地理     | G3     | 4    |
+| 华文     | G3     | 2    |
+| 数学     | G3     | 4    |
+| 综合科学 | **G2** | 3    |
 
 若某课程以地理为 R1、华文为 R2：
 **EL 3 ＋ R1 4 ＋ R2 2 ＋ B1 4 ＋ B2 3 ＝ 16 分。**
@@ -274,13 +278,13 @@ ELR2B2 是用于理工学院文凭入学的**五科成绩积分**。总分越低
 
 ### 🎓 第三部分：理工 vs 初院——差别非常明显
 
-| | **理工学院（ELR2B2）** | **初级学院（L1R4）** |
-|---|---|---|
-| 需要科目数 | 5 | 5（L1 ＋ R1–R4） |
-| 水平要求 | **4 × G3 ＋ 1 × G2** | **五科全部必须 G3** |
-| 英文 | 必须 G3 | 必须 G3 英文**或** G3 高级华文 |
-| G2 可以计入吗？ | **可以——只有一格** | **不可以——任何一格都不行** |
-| 全 G2 学生现实吗？ | **不符合** | **不符合** |
+|                    | **理工学院（ELR2B2）** | **初级学院（L1R4）**           |
+| ------------------ | ---------------------- | ------------------------------ |
+| 需要科目数         | 5                      | 5（L1 ＋ R1–R4）               |
+| 水平要求           | **4 × G3 ＋ 1 × G2**   | **五科全部必须 G3**            |
+| 英文               | 必须 G3                | 必须 G3 英文**或** G3 高级华文 |
+| G2 可以计入吗？    | **可以——只有一格**     | **不可以——任何一格都不行**     |
+| 全 G2 学生现实吗？ | **不符合**             | **不符合**                     |
 
 **直白总结：** 以 G3 为主的 G2 学生可以进理工学院；**以 G2 为主或全 G2 的学生不符合理工学院的积分要求**，因为仍需要四个 G3 科目。而**只有 G2 成绩的学生根本无法组成有效的初院积分**，因为初院积分完全建立在 G3 成绩上。
 
@@ -296,12 +300,12 @@ SEC 制度给 G2 学生的理工学院路径**比旧 N(A) 路线更受承认**�
 
 **第二步：推算起始科目水平。** 这个总分区间通常意味着大多数科目**默认从 G2 起步**，较强的个别科目可以修更高水平。
 
-| 科目 | PSLE AL | 中一可能起始水平 | 原因 |
-|------|---------|------------------|------|
-| **华文** | **2** | **G3** | 单科 AL5 或更好，通常自中一起就符合 G3 资格。 |
-| 数学 | 6 | **G2** | AL6 一般未达 G3 门槛。 |
-| 科学 | 6 | **G2** | 同上。 |
-| 英文 | 7 | **G2** | 此总分区间的默认水平。 |
+| 科目     | PSLE AL | 中一可能起始水平 | 原因                                          |
+| -------- | ------- | ---------------- | --------------------------------------------- |
+| **华文** | **2**   | **G3**           | 单科 AL5 或更好，通常自中一起就符合 G3 资格。 |
+| 数学     | 6       | **G2**           | AL6 一般未达 G3 门槛。                        |
+| 科学     | 6       | **G2**           | 同上。                                        |
+| 英文     | 7       | **G2**           | 此总分区间的默认水平。                        |
 
 所以中一可能的组合是 **1 × G3（华文）＋ 3 × G2（英文、数学、科学）**。最终组合由学校在派位时确认。
 
@@ -319,13 +323,13 @@ SEC 制度给 G2 学生的理工学院路径**比旧 N(A) 路线更受承认**�
 
 **务实的四年时间表**
 
-| 时间 | 重点 |
-|------|------|
-| **中一** | 英文、数学、科学在 G2 阶段争取 **≥75%**。这是解锁 G3 最关键的一年。 |
-| **中一年底** | 第一个提升窗口——达到 ≥75% 的科目可在中二转 G3。 |
-| **中二** | 巩固已提升科目；把仍是 G2 的科目推到 ≥75%；若学校提供，开始修读 G3 人文科目。 |
-| **中二年底** | **第二个也是最后一个标准提升窗口。** 目标：四科达到 G3。 |
-| **中三至中四** | 稳住水平、建立第五科（B2），10–11 月参加 SEC，1 月放榜。 |
+| 时间           | 重点                                                                          |
+| -------------- | ----------------------------------------------------------------------------- |
+| **中一**       | 英文、数学、科学在 G2 阶段争取 **≥75%**。这是解锁 G3 最关键的一年。           |
+| **中一年底**   | 第一个提升窗口——达到 ≥75% 的科目可在中二转 G3。                               |
+| **中二**       | 巩固已提升科目；把仍是 G2 的科目推到 ≥75%；若学校提供，开始修读 G3 人文科目。 |
+| **中二年底**   | **第二个也是最后一个标准提升窗口。** 目标：四科达到 G3。                      |
+| **中三至中四** | 稳住水平、建立第五科（B2），10–11 月参加 SEC，1 月放榜。                      |
 
 ---
 
@@ -337,10 +341,10 @@ G3 数学（**K310**）是旧 O 水准的**初等数学（E-Math）**。G3 附�
 **2. G3 科学不等于必须修纯科学。**
 G3 有两条都合格的路：
 
-| 路线 | 内容 | 科目代码（例） |
-|------|------|----------------|
-| **G3 综合科学** | 一个双科学科目，涵盖三个科学中的**两个** | K326、K327、K328 |
-| **G3 纯科学** | 单一科学，深度更大 | K323（物理）、K324（化学）、K325（生物） |
+| 路线            | 内容                                     | 科目代码（例）                           |
+| --------------- | ---------------------------------------- | ---------------------------------------- |
+| **G3 综合科学** | 一个双科学科目，涵盖三个科学中的**两个** | K326、K327、K328                         |
+| **G3 纯科学**   | 单一科学，深度更大                       | K323（物理）、K324（化学）、K325（生物） |
 
 **G3 综合科学完全满足**理工积分对 G3 的要求。纯科学是选项，主要对打算升初院或特定大学课程的学生有意义。
 
@@ -354,14 +358,14 @@ G3 有两条都合格的路：
 
 ### ❌ 第六部分：误解与事实
 
-| 误解 | 事实 |
-|------|------|
-| “G2 就是新的 N(A)，所以是较弱的资格。” | G2 **就是** N(A) 标准——内容不变、1–6 评分不变。变的是证书与入学规则。 |
-| “G2 学生进不了理工。” | 可以——条件是 **4 G3 ＋ 1 G2**。以 G2 为主就不行。 |
-| “G2 学生成绩好就能进初院。” | 用 G2 成绩不行。**L1R4 每一科都必须是 G3。** |
-| “随时都能提升到 G3。” | MOE 允许中一之后的灵活性，但**由学校决定**。本校明文窗口是**中一年底与中二年底**。 |
-| “G3 数学就是要修 A-Math。” | 不是。两个独立科目、两个独立代码。 |
-| “G3 科学就是要修纯科学。” | 不是。**G3 综合科学**已经足够。 |
+| 误解                                   | 事实                                                                               |
+| -------------------------------------- | ---------------------------------------------------------------------------------- |
+| “G2 就是新的 N(A)，所以是较弱的资格。” | G2 **就是** N(A) 标准——内容不变、1–6 评分不变。变的是证书与入学规则。              |
+| “G2 学生进不了理工。”                  | 可以——条件是 **4 G3 ＋ 1 G2**。以 G2 为主就不行。                                  |
+| “G2 学生成绩好就能进初院。”            | 用 G2 成绩不行。**L1R4 每一科都必须是 G3。**                                       |
+| “随时都能提升到 G3。”                  | MOE 允许中一之后的灵活性，但**由学校决定**。本校明文窗口是**中一年底与中二年底**。 |
+| “G3 数学就是要修 A-Math。”             | 不是。两个独立科目、两个独立代码。                                                 |
+| “G3 科学就是要修纯科学。”              | 不是。**G3 综合科学**已经足够。                                                    |
 
 ---
 
@@ -390,13 +394,13 @@ G3 有两条都合格的路：
 <details>
 <summary>Sources</summary>
 
-- *Ministry of Education (MOE) — Full Subject-Based Banding (Full SBB). https://www.moe.gov.sg/microsites/full-sbb*
-- *MOE — Singapore-Cambridge Secondary Education Certificate (SEC). https://www.moe.gov.sg/secondary/sec*
-- *MOE — Post-Secondary Admissions (polytechnic ELR2B2 and JC L1R4 criteria). https://www.moe.gov.sg/post-secondary/admissions*
-- *MOE — Subject-Based Banding and eligibility for Higher Mother Tongue Language at Secondary 1.*
-- *Chung Cheng High School (Yishun) — Student Handbook (subjects offered at G1/G2/G3; SBB promotion criteria of at least 75% overall score at the end of Secondary 1 and Secondary 2).*
+- [Ministry of Education (MOE) — Full Subject-Based Banding (Full SBB)](https://www.moe.gov.sg/microsites/full-sbb)
+- [MOE — Singapore-Cambridge Secondary Education Certificate (SEC)](https://www.moe.gov.sg/secondary/sec)
+- [MOE — Post-Secondary Admissions (polytechnic ELR2B2 and JC L1R4 criteria)](https://www.moe.gov.sg/post-secondary/admissions)
+- [MOE — Subject-Based Banding and eligibility for Higher Mother Tongue Language at Secondary 1](https://www.moe.gov.sg/microsites/full-sbb)
+- Chung Cheng High School (Yishun) — _Student Handbook_ (subjects offered at G1/G2/G3; SBB promotion criteria of at least 75% overall score at the end of Secondary 1 and Secondary 2).
 
-*Note: Subject codes (K310, K341, K323–K328) refer to SEC syllabuses and should be verified against the current SEAB/MOE syllabus listing for the cohort year.*
+_Note: Subject codes (K310, K341, K323–K328) refer to SEC syllabuses and should be verified against the current SEAB/MOE syllabus listing for the cohort year._
 
 </details>
 

@@ -9,7 +9,7 @@ pubDatetime: 2026-11-25T11:00:00Z
 <details>
 <summary>Sources & Reading Time</summary>
 
-- **Source:** Ministry of Education (MOE) — *Post-Secondary Admission* (ELR2B2 aggregate types and relevant-subject groups); MOE — *Full Subject-Based Banding* and *SEC* pages; individual polytechnic course pages for relevant-subject listings; Chung Cheng High School (Yishun) — *Student Handbook* (SBB promotion criteria). Companion file: *ELR2B2, G1/G2/G3 and the SEC*.
+- **Source:** [Ministry of Education (MOE) — Post-Secondary Admission](https://www.moe.gov.sg/post-secondary/admissions); [MOE — Full Subject-Based Banding](https://www.moe.gov.sg/microsites/full-sbb); [MOE — SEC](https://www.moe.gov.sg/secondary/sec); individual polytechnic course pages for relevant-subject listings; Chung Cheng High School (Yishun) — *Student Handbook*. Companion file: *ELR2B2, G1/G2/G3 and the SEC*.
 - **Reading time:** ~6 min (plus 20–30 min to actually fill it in — that is the point)
 - **How to use it:** Print it, or copy the tables into a document. Fill in **Section A** with your child, then work down. Do not skip Step 5 — it is where most plans fail.
 
@@ -412,11 +412,11 @@ ELR2B2-A 课程的 R1 清单列的是**具体**科目——地理、历史、文
 <details>
 <summary>Sources</summary>
 
-- *Ministry of Education (MOE) — Post-Secondary Admission (ELR2B2 aggregate types and relevant-subject groups). https://www.moe.gov.sg/post-secondary/admissions*
-- *MOE — Full Subject-Based Banding (Full SBB). https://www.moe.gov.sg/microsites/full-sbb*
-- *MOE — Singapore-Cambridge Secondary Education Certificate (SEC). https://www.moe.gov.sg/secondary/sec*
-- *Individual polytechnic course pages — Entry Requirements sections (R1/R2 relevant-subject listings vary by course; verify per course).*
-- *Chung Cheng High School (Yishun) — Student Handbook (SBB promotion criterion of at least 75% overall score at the end of Secondary 1 and Secondary 2).*
+- [Ministry of Education (MOE) — Post-Secondary Admission](https://www.moe.gov.sg/post-secondary/admissions)
+- [MOE — Full Subject-Based Banding (Full SBB)](https://www.moe.gov.sg/microsites/full-sbb)
+- [MOE — Singapore-Cambridge Secondary Education Certificate (SEC)](https://www.moe.gov.sg/secondary/sec)
+- Individual polytechnic course pages — Entry Requirements sections (R1/R2 relevant-subject listings vary by course; verify per course).
+- Chung Cheng High School (Yishun) — *Student Handbook* (SBB promotion criterion of at least 75% overall score at the end of Secondary 1 and Secondary 2).
 
 *Note: The aggregate-type groupings in Step 2 are a simplified summary for planning purposes. The authoritative relevant-subject list for any course is the one published on that course's polytechnic page for the applicable intake year.*
 

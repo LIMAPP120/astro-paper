@@ -232,7 +232,7 @@ If the school cannot point to a document, ask: *"Is the 75% benchmark the one yo
 <details>
 <summary>Sources</summary>
 
-- *Ministry of Education (MOE) — Full Subject-Based Banding (Full SBB). https://www.moe.gov.sg/microsites/full-sbb*
+- *Ministry of Education (MOE) — Full Subject-Based Banding (Full SBB). https://www.moe.gov.sg/psle-fsbb/full-subject-based-banding/main*
 - *MOE — Singapore-Cambridge Secondary Education Certificate (SEC). https://www.moe.gov.sg/secondary/sec*
 - *MOE — Post-Secondary Admission (ELR2B2 aggregate types and relevant-subject groups). https://www.moe.gov.sg/post-secondary/admissions*
 - *MOE — Eligibility criteria for Higher Mother Tongue Language at Secondary 1 (PSLE MTL AL1/AL2, or HMTL Distinction/Merit; applies from the 2026 Secondary 1 cohort).*
