@@ -6,11 +6,10 @@ pubDatetime: 2026-10-30T07:45:00Z
 
 # GEP Ends 2027: Your P3 Child No Longer Transfers Schools — the 15 Centres, the One August Test, and What MOE Has Not Told You Yet
 
-
 <details>
 <summary>Sources</summary>
 
-- **Source:** MOE — *Learning Together with Different Strengths and Needs* (press release, 3 March 2026); MOE — *We Learn for Life Together* (Committee of Supply 2026, 3 March 2026); The Straits Times — *Post-GEP: Advanced modules outside school for high-ability pupils* (4 March 2026); CNA — *15 schools to host advanced modules as Singapore discontinues Gifted Education Programme* (3 March 2026); The Singapore Syllabus — *GEP Replacement 2027: What P3 and P4 Parents Should Know* (updated 26 October 2026); MOE Committee of Supply 2026 infographic — *Refreshed Approach to Support Primary School Students*
+- **Source:** MOE — _Learning Together with Different Strengths and Needs_ (press release, 3 March 2026); MOE — _We Learn for Life Together_ (Committee of Supply 2026, 3 March 2026); The Straits Times — _Post-GEP: Advanced modules outside school for high-ability pupils_ (4 March 2026); CNA — _15 schools to host advanced modules as Singapore discontinues Gifted Education Programme_ (3 March 2026); The Singapore Syllabus — _GEP Replacement 2027: What P3 and P4 Parents Should Know_ (updated 26 October 2026); MOE Committee of Supply 2026 infographic — _Refreshed Approach to Support Primary School Students_
 - **Reading time:** ~4 min
 
 </details>
@@ -20,7 +19,12 @@ pubDatetime: 2026-10-30T07:45:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![MOE Gifted Education Programme](/images/gep.webp)
+
+**[MOE Gifted Education Programme](https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education)**
 
 ### GEP Replacement 2027: 15 Centres, One August Test, and No More School Transfers
 
@@ -38,23 +42,23 @@ Students assessed as needing stretch **beyond** what their own school offers can
 
 The full list, with the nearest MRT station published by MOE:
 
-| Designated centre | Nearest MRT |
-|-------------------|-------------|
-| **Ahmad Ibrahim Primary** | Yishun |
-| **Clementi Primary** | Clementi |
-| **Geylang Methodist School (Primary)** | Aljunied |
-| **Innova Primary** | Woodlands South |
-| **Jurong West Primary** | Pioneer |
-| **Kheng Cheng School** | Braddell |
-| **Palm View Primary** | Buangkok |
-| **Pioneer Primary** | Tengah Park |
-| **Punggol View Primary** | Punggol |
-| **Queenstown Primary** | Queenstown |
-| **St Gabriel's Primary** | Lorong Chuan |
-| **Tampines Primary** | Tampines |
-| **Teck Ghee Primary** | Ang Mo Kio |
-| **Yew Tee Primary** | Yew Tee |
-| **Yu Neng Primary** | Bedok Reservoir |
+| Designated centre                      | Nearest MRT     |
+| -------------------------------------- | --------------- |
+| **Ahmad Ibrahim Primary**              | Yishun          |
+| **Clementi Primary**                   | Clementi        |
+| **Geylang Methodist School (Primary)** | Aljunied        |
+| **Innova Primary**                     | Woodlands South |
+| **Jurong West Primary**                | Pioneer         |
+| **Kheng Cheng School**                 | Braddell        |
+| **Palm View Primary**                  | Buangkok        |
+| **Pioneer Primary**                    | Tengah Park     |
+| **Punggol View Primary**               | Punggol         |
+| **Queenstown Primary**                 | Queenstown      |
+| **St Gabriel's Primary**               | Lorong Chuan    |
+| **Tampines Primary**                   | Tampines        |
+| **Teck Ghee Primary**                  | Ang Mo Kio      |
+| **Yew Tee Primary**                    | Yew Tee         |
+| **Yu Neng Primary**                    | Bedok Reservoir |
 
 **The identification change that matters most**
 
@@ -80,7 +84,12 @@ Three moves. First, **ask the school, not the internet** — the school is the c
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![MOE Gifted Education Programme](/images/gep.webp)
+
+**[MOE Gifted Education Programme](https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education)**
 
 ### 2027年GEP被取代：15个中心、一次8月测试，而且不再转校
 
@@ -98,23 +107,23 @@ Three moves. First, **ask the school, not the internet** — the school is the c
 
 完整名单及教育部公布的最邻近地铁站：
 
-| 指定中心 | 最邻近地铁站 |
-|----------|-------------|
-| **Ahmad Ibrahim Primary** | Yishun |
-| **Clementi Primary** | Clementi |
-| **Geylang Methodist School (Primary)** | Aljunied |
-| **Innova Primary** | Woodlands South |
-| **Jurong West Primary** | Pioneer |
-| **Kheng Cheng School** | Braddell |
-| **Palm View Primary** | Buangkok |
-| **Pioneer Primary** | Tengah Park |
-| **Punggol View Primary** | Punggol |
-| **Queenstown Primary** | Queenstown |
-| **St Gabriel's Primary** | Lorong Chuan |
-| **Tampines Primary** | Tampines |
-| **Teck Ghee Primary** | Ang Mo Kio |
-| **Yew Tee Primary** | Yew Tee |
-| **Yu Neng Primary** | Bedok Reservoir |
+| 指定中心                               | 最邻近地铁站    |
+| -------------------------------------- | --------------- |
+| **Ahmad Ibrahim Primary**              | Yishun          |
+| **Clementi Primary**                   | Clementi        |
+| **Geylang Methodist School (Primary)** | Aljunied        |
+| **Innova Primary**                     | Woodlands South |
+| **Jurong West Primary**                | Pioneer         |
+| **Kheng Cheng School**                 | Braddell        |
+| **Palm View Primary**                  | Buangkok        |
+| **Pioneer Primary**                    | Tengah Park     |
+| **Punggol View Primary**               | Punggol         |
+| **Queenstown Primary**                 | Queenstown      |
+| **St Gabriel's Primary**               | Lorong Chuan    |
+| **Tampines Primary**                   | Tampines        |
+| **Teck Ghee Primary**                  | Ang Mo Kio      |
+| **Yew Tee Primary**                    | Yew Tee         |
+| **Yu Neng Primary**                    | Bedok Reservoir |
 
 **最重要的鉴别方式变化**
 
@@ -140,7 +149,12 @@ Three moves. First, **ask the school, not the internet** — the school is the c
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![MOE Gifted Education Programme](/images/gep.webp)
+
+**[MOE Gifted Education Programme](https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education)**
 
 ### GEP Diganti 2027: 15 Pusat, Satu Ujian Ogos, dan Tiada Lagi Pertukaran Sekolah
 
@@ -158,23 +172,23 @@ Murid yang dinilai memerlukan cabaran **melebihi** apa yang sekolah sendiri tawa
 
 Senarai penuh, dengan stesen MRT terdekat yang diterbitkan oleh MOE:
 
-| Pusat ditetapkan | Stesen MRT terdekat |
-|------------------|---------------------|
-| **Ahmad Ibrahim Primary** | Yishun |
-| **Clementi Primary** | Clementi |
-| **Geylang Methodist School (Primary)** | Aljunied |
-| **Innova Primary** | Woodlands South |
-| **Jurong West Primary** | Pioneer |
-| **Kheng Cheng School** | Braddell |
-| **Palm View Primary** | Buangkok |
-| **Pioneer Primary** | Tengah Park |
-| **Punggol View Primary** | Punggol |
-| **Queenstown Primary** | Queenstown |
-| **St Gabriel's Primary** | Lorong Chuan |
-| **Tampines Primary** | Tampines |
-| **Teck Ghee Primary** | Ang Mo Kio |
-| **Yew Tee Primary** | Yew Tee |
-| **Yu Neng Primary** | Bedok Reservoir |
+| Pusat ditetapkan                       | Stesen MRT terdekat |
+| -------------------------------------- | ------------------- |
+| **Ahmad Ibrahim Primary**              | Yishun              |
+| **Clementi Primary**                   | Clementi            |
+| **Geylang Methodist School (Primary)** | Aljunied            |
+| **Innova Primary**                     | Woodlands South     |
+| **Jurong West Primary**                | Pioneer             |
+| **Kheng Cheng School**                 | Braddell            |
+| **Palm View Primary**                  | Buangkok            |
+| **Pioneer Primary**                    | Tengah Park         |
+| **Punggol View Primary**               | Punggol             |
+| **Queenstown Primary**                 | Queenstown          |
+| **St Gabriel's Primary**               | Lorong Chuan        |
+| **Tampines Primary**                   | Tampines            |
+| **Teck Ghee Primary**                  | Ang Mo Kio          |
+| **Yew Tee Primary**                    | Yew Tee             |
+| **Yu Neng Primary**                    | Bedok Reservoir     |
 
 **Perubahan pengenalpastian yang paling penting**
 
@@ -200,7 +214,12 @@ Tiga langkah. Pertama, **tanya sekolah, bukan internet** — sekolah ialah salur
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![MOE Gifted Education Programme](/images/gep.webp)
+
+**[MOE Gifted Education Programme](https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education)**
 
 ### GEP 2027-இல் மாற்றப்படுகிறது: 15 மையங்கள், ஒரு ஆகஸ்ட் தேர்வு, இனி பள்ளி மாற்றம் இல்லை
 
@@ -218,23 +237,23 @@ Tiga langkah. Pertama, **tanya sekolah, bukan internet** — sekolah ialah salur
 
 MOE வெளியிட்ட முழுப் பட்டியல், அருகிலுள்ள MRT நிலையத்துடன்:
 
-| நியமிக்கப்பட்ட மையம் | அருகிலுள்ள MRT |
-|----------------------|-----------------|
-| **Ahmad Ibrahim Primary** | Yishun |
-| **Clementi Primary** | Clementi |
-| **Geylang Methodist School (Primary)** | Aljunied |
-| **Innova Primary** | Woodlands South |
-| **Jurong West Primary** | Pioneer |
-| **Kheng Cheng School** | Braddell |
-| **Palm View Primary** | Buangkok |
-| **Pioneer Primary** | Tengah Park |
-| **Punggol View Primary** | Punggol |
-| **Queenstown Primary** | Queenstown |
-| **St Gabriel's Primary** | Lorong Chuan |
-| **Tampines Primary** | Tampines |
-| **Teck Ghee Primary** | Ang Mo Kio |
-| **Yew Tee Primary** | Yew Tee |
-| **Yu Neng Primary** | Bedok Reservoir |
+| நியமிக்கப்பட்ட மையம்                   | அருகிலுள்ள MRT  |
+| -------------------------------------- | --------------- |
+| **Ahmad Ibrahim Primary**              | Yishun          |
+| **Clementi Primary**                   | Clementi        |
+| **Geylang Methodist School (Primary)** | Aljunied        |
+| **Innova Primary**                     | Woodlands South |
+| **Jurong West Primary**                | Pioneer         |
+| **Kheng Cheng School**                 | Braddell        |
+| **Palm View Primary**                  | Buangkok        |
+| **Pioneer Primary**                    | Tengah Park     |
+| **Punggol View Primary**               | Punggol         |
+| **Queenstown Primary**                 | Queenstown      |
+| **St Gabriel's Primary**               | Lorong Chuan    |
+| **Tampines Primary**                   | Tampines        |
+| **Teck Ghee Primary**                  | Ang Mo Kio      |
+| **Yew Tee Primary**                    | Yew Tee         |
+| **Yu Neng Primary**                    | Bedok Reservoir |
 
 **மிக முக்கியமான அடையாளம் காணல் மாற்றம்**
 
@@ -263,13 +282,13 @@ MOE மூன்று விஷயங்களில் தெளிவாக �
 <details>
 <summary>Sources</summary>
 
-- *MOE — Learning Together with Different Strengths and Needs (press release, 3 March 2026): GEP discontinued in current form; school-based provisions ~10% (up from ~7%); centre-based advanced modules at 15 designated centres; two-hour weekly subject modules; interdisciplinary holiday modules; specially trained teachers; 15 centres chosen for geographic spread and public transport accessibility; P3 August 2026 first one-stage identification; later entry points end of each semester in P4 and P5. https://www.moe.gov.sg/news/press-releases/20260303-learning-together-with-different-strengths-and-needs*
-- *MOE — We Learn for Life Together (Committee of Supply 2026, 3 March 2026): PM Lawrence Wong announced discontinuation at NDR 2024; ~10% cohort; 15 primary schools as designated centres from 2027; P3 2026 first batch; schools may nominate P4 and P5 students subsequently. https://www.moe.gov.sg/news/press-releases/20260303-we-learn-for-life-together-building-a-we-first-society-through-education*
-- *The Straits Times — Post-GEP: Advanced modules outside school for high-ability pupils (4 March 2026), via Magzter: 15 centres including Ahmad Ibrahim, Pioneer and Yu Neng; 20 specially deployed teachers including former GEP teachers; at least 2% of pupils benefit versus top 1% under GEP; curricula de-linked from national curriculum; 2025 trial well received. https://www.magzter.com*
-- *CNA — 15 schools to host advanced modules as Singapore discontinues Gifted Education Programme (3 March 2026): full list of 15 schools. https://www.channelnewsasia.com*
-- *The Singapore Syllabus — GEP Replacement 2027: What P3 and P4 Parents Should Know (updated 26 October 2026): timeline 1984–2028; two-layer model; 15 centres with nearest MRT; nine GEP schools and 2028 end date; one-stage August P3 exercise; later P4/P5 entry points; MOE briefing says English and Maths only, de-linked from PSLE, acceleration may cause more harm than good; four unpublished items (outcome notification, centre allocation, 2027 P3 exercise date, test format); S1 posting still PSLE-based. https://thesingaporesyllabus.com/blog/gep-replacement-2027*
-- *MOE Committee of Supply 2026 infographic — Refreshed Approach to Support Primary School Students: 15 designated centres with nearest MRT stations. https://isomer-user-content.by.gov.sg*
-- *MOE — Gifted Education Programme overview: nine GEP primary schools listed; current form ceases admitting new P4 students from 2027; existing classes until 2028. https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education*
+- _MOE — Learning Together with Different Strengths and Needs (press release, 3 March 2026): GEP discontinued in current form; school-based provisions ~10% (up from ~7%); centre-based advanced modules at 15 designated centres; two-hour weekly subject modules; interdisciplinary holiday modules; specially trained teachers; 15 centres chosen for geographic spread and public transport accessibility; P3 August 2026 first one-stage identification; later entry points end of each semester in P4 and P5. https://www.moe.gov.sg/news/press-releases/20260303-learning-together-with-different-strengths-and-needs_
+- _MOE — We Learn for Life Together (Committee of Supply 2026, 3 March 2026): PM Lawrence Wong announced discontinuation at NDR 2024; ~10% cohort; 15 primary schools as designated centres from 2027; P3 2026 first batch; schools may nominate P4 and P5 students subsequently. https://www.moe.gov.sg/news/press-releases/20260303-we-learn-for-life-together-building-a-we-first-society-through-education_
+- _The Straits Times — Post-GEP: Advanced modules outside school for high-ability pupils (4 March 2026), via Magzter: 15 centres including Ahmad Ibrahim, Pioneer and Yu Neng; 20 specially deployed teachers including former GEP teachers; at least 2% of pupils benefit versus top 1% under GEP; curricula de-linked from national curriculum; 2025 trial well received. https://www.magzter.com_
+- _CNA — 15 schools to host advanced modules as Singapore discontinues Gifted Education Programme (3 March 2026): full list of 15 schools. https://www.channelnewsasia.com_
+- _The Singapore Syllabus — GEP Replacement 2027: What P3 and P4 Parents Should Know (updated 26 October 2026): timeline 1984–2028; two-layer model; 15 centres with nearest MRT; nine GEP schools and 2028 end date; one-stage August P3 exercise; later P4/P5 entry points; MOE briefing says English and Maths only, de-linked from PSLE, acceleration may cause more harm than good; four unpublished items (outcome notification, centre allocation, 2027 P3 exercise date, test format); S1 posting still PSLE-based. https://thesingaporesyllabus.com/blog/gep-replacement-2027_
+- _MOE Committee of Supply 2026 infographic — Refreshed Approach to Support Primary School Students: 15 designated centres with nearest MRT stations. https://isomer-user-content.by.gov.sg_
+- _MOE — Gifted Education Programme overview: nine GEP primary schools listed; current form ceases admitting new P4 students from 2027; existing classes until 2028. https://www.moe.gov.sg/education-in-sg/our-programmes/gifted-education_
 
 </details>
 

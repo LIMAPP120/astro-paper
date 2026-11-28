@@ -9,7 +9,7 @@ pubDatetime: 2026-11-11T09:00:00Z
 <details>
 <summary>Sources</summary>
 
-- **Source:** CNA — *School meal ordering app Tappee hit by cybersecurity incident, says SATS; four schools affected* (10 November 2026); The Straits Times — *Meal ordering app Tappee suffers cyberbreach, says SATS; four schools affected* (10 November 2026); Malay Mail — *Cyberattack on Singapore school meal app exposes children’s personal data across four schools* (11 November 2026); Zaobao — *学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄* (10 November 2026); 8world — same report (11 November 2026); Nestia / Goody Feed — *Tappee Data Breach Exposes Student Details at Four Singapore Schools* (11 November 2026)
+- **Source:** CNA — _School meal ordering app Tappee hit by cybersecurity incident, says SATS; four schools affected_ (10 November 2026); The Straits Times — _Meal ordering app Tappee suffers cyberbreach, says SATS; four schools affected_ (10 November 2026); Malay Mail — _Cyberattack on Singapore school meal app exposes children’s personal data across four schools_ (11 November 2026); Zaobao — _学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄_ (10 November 2026); 8world — same report (11 November 2026); Nestia / Goody Feed — _Tappee Data Breach Exposes Student Details at Four Singapore Schools_ (11 November 2026)
 - **Reading time:** ~4 min
 
 </details>
@@ -19,7 +19,12 @@ pubDatetime: 2026-11-11T09:00:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![Straits Times - Meal Ordering App Cyberbreach](/images/tappee.webp)
+
+**[Straits Times - Meal Ordering App Cyberbreach](https://www.straitstimes.com/singapore/meal-ordering-app-tappee-suffers-cyber-breach-says-sats-four-schools-affected)**
 
 ### Tappee Breach: Names, Emails, FAS Status and Allergy Data — Four Schools Affected, Names Withheld
 
@@ -29,11 +34,11 @@ Food solutions provider **SATS** disclosed on **10 November 2026** that its scho
 
 The data falls into three categories, and parents should read all three:
 
-| Tier | Data exposed | Who is affected |
-|------|-------------|-----------------|
-| **Tier 1 — Basic identifiers** | Student names, student email addresses, **concession card numbers**, and some parents’ and guardians’ email addresses | The broadest set of affected users |
-| **Tier 2 — Financial status** | **Whether a student receives financial assistance (FAS)** | Students on FAS — a subset of affected users |
-| **Tier 3 — Sensitive health data** | **Allergy profiles, height, weight and caloric intake** | **“A small number of records”** — SATS’s own wording |
+| Tier                               | Data exposed                                                                                                          | Who is affected                                      |
+| ---------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- |
+| **Tier 1 — Basic identifiers**     | Student names, student email addresses, **concession card numbers**, and some parents’ and guardians’ email addresses | The broadest set of affected users                   |
+| **Tier 2 — Financial status**      | **Whether a student receives financial assistance (FAS)**                                                             | Students on FAS — a subset of affected users         |
+| **Tier 3 — Sensitive health data** | **Allergy profiles, height, weight and caloric intake**                                                               | **“A small number of records”** — SATS’s own wording |
 
 SATS stated that **no banking or credit card information** was compromised, and **no student identification documents or images** — because the application **did not collect them**. The **number of affected students has not been disclosed**, which means the full scale remains unclear.
 
@@ -45,7 +50,7 @@ Allergy and health data is **sensitive personal data** under Singapore’s PDPA 
 
 The vulnerability was in **Tappee itself**, which was **developed and maintained by third-party technology vendor Serial Multivision**. SATS said: **“Upon detection of the incident, we immediately instructed Serial to suspend access to the Tappee application. SATS confirms that our own IT infrastructure has not been compromised.”** The app is **temporarily suspended** while security reviews and remedial work are carried out. **School meal services were not disrupted** — orders are being handled **directly through the participating schools**.
 
-The **Personal Data Protection Commission (PDPC)** confirmed it is **investigating**. The **Cyber Security Agency of Singapore (CSA)** has **contacted SATS to offer assistance**, according to *The Straits Times*. SATS said it has **contacted the affected schools** and is **notifying individuals** whose information was compromised.
+The **Personal Data Protection Commission (PDPC)** confirmed it is **investigating**. The **Cyber Security Agency of Singapore (CSA)** has **contacted SATS to offer assistance**, according to _The Straits Times_. SATS said it has **contacted the affected schools** and is **notifying individuals** whose information was compromised.
 
 **What parents should do this week — a five-step checklist**
 
@@ -62,7 +67,12 @@ School meal apps are now **routine infrastructure** in Singapore primary schools
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![Straits Times - Meal Ordering App Cyberbreach](/images/tappee.webp)
+
+**[Straits Times - Meal Ordering App Cyberbreach](https://www.straitstimes.com/singapore/meal-ordering-app-tappee-suffers-cyber-breach-says-sats-four-schools-affected)**
 
 ### Tappee数据泄露：姓名、电邮、经济援助状态与过敏数据——四所学校受影响，校名未公开
 
@@ -72,11 +82,11 @@ School meal apps are now **routine infrastructure** in Singapore primary schools
 
 数据分为三类，家长应全部阅读：
 
-| 层级 | 泄露数据 | 受影响对象 |
-|------|----------|------------|
-| **第一层——基本识别信息** | 学生姓名、学生电邮地址、**学生车资卡号码**，以及部分家长和监护人的电邮地址 | 最广泛的受影响用户群 |
-| **第二层——经济状况** | **学生是否领取经济援助（FAS）** | 领取FAS的学生——受影响用户中的一部分 |
-| **第三层——敏感健康数据** | **过敏档案、身高、体重和卡路里摄入量** | **“少量记录”** ——SATS自己的措辞 |
+| 层级                     | 泄露数据                                                                   | 受影响对象                          |
+| ------------------------ | -------------------------------------------------------------------------- | ----------------------------------- |
+| **第一层——基本识别信息** | 学生姓名、学生电邮地址、**学生车资卡号码**，以及部分家长和监护人的电邮地址 | 最广泛的受影响用户群                |
+| **第二层——经济状况**     | **学生是否领取经济援助（FAS）**                                            | 领取FAS的学生——受影响用户中的一部分 |
+| **第三层——敏感健康数据** | **过敏档案、身高、体重和卡路里摄入量**                                     | **“少量记录”** ——SATS自己的措辞     |
 
 SATS表示**没有银行或信用卡信息**被泄露，也**没有学生身份证件或图像**——因为该应用**并未收集这些信息**。**受影响学生人数尚未披露**，因此完整规模仍不清楚。
 
@@ -105,7 +115,12 @@ SATS表示**没有银行或信用卡信息**被泄露，也**没有学生身份�
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![Straits Times - Meal Ordering App Cyberbreach](/images/tappee.webp)
+
+**[Straits Times - Meal Ordering App Cyberbreach](https://www.straitstimes.com/singapore/meal-ordering-app-tappee-suffers-cyber-breach-says-sats-four-schools-affected)**
 
 ### Pelanggaran Tappee: Nama, E-mel, Status FAS dan Data Alahan — Empat Sekolah Terjejas, Nama Dirahsiakan
 
@@ -115,11 +130,11 @@ Penyedia penyelesaian makanan **SATS** mendedahkan pada **10 November 2026** bah
 
 Data terbahagi kepada tiga kategori, dan ibu bapa perlu membaca kesemuanya:
 
-| Peringkat | Data terdedah | Siapa terjejas |
-|-----------|---------------|----------------|
-| **Peringkat 1 — Pengecam asas** | Nama pelajar, alamat e-mel pelajar, **nombor kad konsesi**, dan sebahagian alamat e-mel ibu bapa serta penjaga | Kumpulan pengguna terjejas paling luas |
-| **Peringkat 2 — Status kewangan** | **Sama ada pelajar menerima bantuan kewangan (FAS)** | Pelajar FAS — sebahagian daripada pengguna terjejas |
-| **Peringkat 3 — Data kesihatan sensitif** | **Profil alahan, tinggi, berat dan pengambilan kalori** | **“Sejumlah kecil rekod”** — kata SATS sendiri |
+| Peringkat                                 | Data terdedah                                                                                                  | Siapa terjejas                                      |
+| ----------------------------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| **Peringkat 1 — Pengecam asas**           | Nama pelajar, alamat e-mel pelajar, **nombor kad konsesi**, dan sebahagian alamat e-mel ibu bapa serta penjaga | Kumpulan pengguna terjejas paling luas              |
+| **Peringkat 2 — Status kewangan**         | **Sama ada pelajar menerima bantuan kewangan (FAS)**                                                           | Pelajar FAS — sebahagian daripada pengguna terjejas |
+| **Peringkat 3 — Data kesihatan sensitif** | **Profil alahan, tinggi, berat dan pengambilan kalori**                                                        | **“Sejumlah kecil rekod”** — kata SATS sendiri      |
 
 SATS menyatakan **tiada maklumat bank atau kad kredit** terjejas, dan **tiada dokumen atau imej pengenalan pelajar** — kerana aplikasi itu **tidak mengumpulnya**. **Bilangan pelajar terjejas tidak didedahkan**, bermakna skala penuh masih tidak jelas.
 
@@ -131,7 +146,7 @@ Data alahan dan kesihatan ialah **data peribadi sensitif** di bawah rangka kerja
 
 Kelemahan itu terletak pada **Tappee sendiri**, yang **dibangunkan dan diselenggara oleh vendor teknologi pihak ketiga Serial Multivision**. SATS berkata: **“Sebaik pengesanan insiden, kami segera mengarahkan Serial menggantung akses kepada aplikasi Tappee. SATS mengesahkan infrastruktur IT kami sendiri tidak terjejas.”** Aplikasi **digantung sementara** semasa semakan keselamatan dan kerja pemulihan dijalankan. **Perkhidmatan makanan sekolah tidak terganggu** — pesanan kini dikendalikan **terus melalui sekolah yang terlibat**.
 
-**Suruhanjaya Perlindungan Data Peribadi (PDPC)** mengesahkan ia **sedang menyiasat**. **Agensi Keselamatan Siber Singapura (CSA)** telah **menghubungi SATS untuk menawarkan bantuan**, menurut *The Straits Times*. SATS berkata ia telah **menghubungi sekolah terjejas** dan **memberitahu individu** yang maklumatnya terjejas.
+**Suruhanjaya Perlindungan Data Peribadi (PDPC)** mengesahkan ia **sedang menyiasat**. **Agensi Keselamatan Siber Singapura (CSA)** telah **menghubungi SATS untuk menawarkan bantuan**, menurut _The Straits Times_. SATS berkata ia telah **menghubungi sekolah terjejas** dan **memberitahu individu** yang maklumatnya terjejas.
 
 **Apa yang ibu bapa patut lakukan minggu ini — senarai semak lima langkah**
 
@@ -148,7 +163,12 @@ Aplikasi makanan sekolah kini merupakan **infrastruktur rutin** di sekolah renda
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![Straits Times - Meal Ordering App Cyberbreach](/images/tappee.webp)
+
+**[Straits Times - Meal Ordering App Cyberbreach](https://www.straitstimes.com/singapore/meal-ordering-app-tappee-suffers-cyber-breach-says-sats-four-schools-affected)**
 
 ### Tappee தரவு மீறல்: பெயர்கள், மின்னஞ்சல்கள், FAS நிலை மற்றும் ஒவ்வாமை தரவு — நான்கு பள்ளிகள் பாதிக்கப்பட்டன, பெயர்கள் தடுத்து வைக்கப்பட்டன
 
@@ -158,11 +178,11 @@ Aplikasi makanan sekolah kini merupakan **infrastruktur rutin** di sekolah renda
 
 தரவு மூன்று வகைகளாகப் பிரிகிறது, பெற்றோர் மூன்றையும் படிக்க வேண்டும்:
 
-| அடுக்கு | வெளிப்பட்ட தரவு | யார் பாதிக்கப்படுகிறார்கள் |
-|---------|-------------------|----------------------------|
-| **அடுக்கு 1 — அடிப்படை அடையாளங்காட்டிகள்** | மாணவர் பெயர்கள், மாணவர் மின்னஞ்சல் முகவரிகள், **சலுகை அட்டை எண்கள்**, சில பெற்றோர் மற்றும் பாதுகாவலர்களின் மின்னஞ்சல் முகவரிகள் | பாதிக்கப்பட்ட பயனர்களின் பரந்த தொகுப்பு |
-| **அடுக்கு 2 — நிதி நிலை** | **ஒரு மாணவர் நிதி உதவி (FAS) பெறுகிறாரா** | FAS-இல் உள்ள மாணவர்கள் — பாதிக்கப்பட்டவர்களின் ஒரு பகுதி |
-| **அடுக்கு 3 — உணர்திறன் உடல்நலத் தரவு** | **ஒவ்வாமை சுயவிவரங்கள், உயரம், எடை மற்றும் கலோரி உட்கொள்ளல்** | **“சிறிய எண்ணிக்கையிலான பதிவுகள்”** — SATS-இன் சொந்த வார்த்தைகள் |
+| அடுக்கு                                    | வெளிப்பட்ட தரவு                                                                                                                 | யார் பாதிக்கப்படுகிறார்கள்                                       |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| **அடுக்கு 1 — அடிப்படை அடையாளங்காட்டிகள்** | மாணவர் பெயர்கள், மாணவர் மின்னஞ்சல் முகவரிகள், **சலுகை அட்டை எண்கள்**, சில பெற்றோர் மற்றும் பாதுகாவலர்களின் மின்னஞ்சல் முகவரிகள் | பாதிக்கப்பட்ட பயனர்களின் பரந்த தொகுப்பு                          |
+| **அடுக்கு 2 — நிதி நிலை**                  | **ஒரு மாணவர் நிதி உதவி (FAS) பெறுகிறாரா**                                                                                       | FAS-இல் உள்ள மாணவர்கள் — பாதிக்கப்பட்டவர்களின் ஒரு பகுதி         |
+| **அடுக்கு 3 — உணர்திறன் உடல்நலத் தரவு**    | **ஒவ்வாமை சுயவிவரங்கள், உயரம், எடை மற்றும் கலோரி உட்கொள்ளல்**                                                                   | **“சிறிய எண்ணிக்கையிலான பதிவுகள்”** — SATS-இன் சொந்த வார்த்தைகள் |
 
 **வங்கி அல்லது கிரெடிட் கார்டு தகவல்** சமரசம் செய்யப்படவில்லை என்றும், **மாணவர் அடையாள ஆவணங்கள் அல்லது படங்கள்** இல்லை என்றும் SATS கூறியது — ஏனெனில் செயலி **அவற்றைச் சேகரிக்கவில்லை**. **பாதிக்கப்பட்ட மாணவர்களின் எண்ணிக்கை வெளியிடப்படவில்லை**, அதாவது முழ அளவு தெளிவாக இல்லை.
 
@@ -174,7 +194,7 @@ Aplikasi makanan sekolah kini merupakan **infrastruktur rutin** di sekolah renda
 
 பலவீனம் **Tappee-இலேயே** இருந்தது, இது **மூன்றாம் தரப்பு தொழில்நுட்ப விற்பனையாளர் Serial Multivision-ஆல் உருவாக்கப்பட்டு பராமரிக்கப்படுகிறது**. SATS கூறியது: **“சம்பவம் கண்டறியப்பட்டவுடன், Tappee செயலிக்கான அணுகலை இடைநிறுத்த Serial-ஐ உடனடியாக அறிவுறுத்தினோம். எங்கள் சொந்த IT உள்கட்டமைப்பு சமரசம் செய்யப்படவில்லை என SATS உறுதிப்படுத்துகிறது.”** பாதுகாப்பு மதிப்பாய்வுகள் மற்றும் சீரமைப்புப் பணிகள் நடைபெறும்போது செயலி **தற்காலிகமாக இடைநிறுத்தப்பட்டுள்ளது**. **பள்ளி உணவு சேவைகள் பாதிக்கப்படவில்லை** — ஆர்டர்கள் **பங்கேற்கும் பள்ளிகள் மூலம் நேரடியாக** கையாளப்படுகின்றன.
 
-**தனிப்பட்ட தரவு பாதுகாப்பு ஆணையம் (PDPC)** விசாரணை நடத்துவதை உறுதிப்படுத்தியது. **சிங்கப்பூர் சைபர் பாதுகாப்பு நிறுவனம் (CSA)** உதவி வழங்க **SATS-ஐ தொடர்பு கொண்டுள்ளது** என்று *The Straits Times* தெரிவித்தது. SATS தான் **பாதிக்கப்பட்ட பள்ளிகளைத் தொடர்பு கொண்டது** என்றும், தகவல் சமரசம் செய்யப்பட்ட **நபர்களுக்கு அறிவித்து வருவதாகவும்** கூறியது.
+**தனிப்பட்ட தரவு பாதுகாப்பு ஆணையம் (PDPC)** விசாரணை நடத்துவதை உறுதிப்படுத்தியது. **சிங்கப்பூர் சைபர் பாதுகாப்பு நிறுவனம் (CSA)** உதவி வழங்க **SATS-ஐ தொடர்பு கொண்டுள்ளது** என்று _The Straits Times_ தெரிவித்தது. SATS தான் **பாதிக்கப்பட்ட பள்ளிகளைத் தொடர்பு கொண்டது** என்றும், தகவல் சமரசம் செய்யப்பட்ட **நபர்களுக்கு அறிவித்து வருவதாகவும்** கூறியது.
 
 **பெற்றோர் இந்த வாரம் செய்ய வேண்டியவை — ஐந்து படி சரிபார்ப்புப் பட்டியல்**
 
@@ -194,12 +214,12 @@ Aplikasi makanan sekolah kini merupakan **infrastruktur rutin** di sekolah renda
 <details>
 <summary>Sources</summary>
 
-- *CNA — School meal ordering app Tappee hit by cybersecurity incident, says SATS; four schools affected (10 November 2026): SATS statement; no banking/credit card or student ID documents compromised; app did not collect them; four schools affected. https://www.channelnewsasia.com/singapore/tappee-school-meal-ordering-app-cybersecurity-incident-sats-four-schools-affected-* (URL truncated in source)*
-- *The Straits Times — Meal ordering app Tappee suffers cyberbreach, says SATS; four schools affected (10 November 2026): malicious access by unauthorised external party; CSA contacted SATS to offer assistance. https://www.straitstimes.com/singapore/tappee-meal-ordering-app-cyberbreach-sats-four-schools-affected*
-- *Malay Mail — Cyberattack on Singapore school meal app exposes children’s personal data across four schools (11 November 2026): full data tier breakdown including allergy profiles, height, weight, caloric intake; FAS status; concession card numbers; Serial Multivision as third-party vendor; PDPC investigating; SATS withholding school names. https://www.malaymail.com/news/singapore/2026/11/11/cyberattack-on-singapore-school-meal-app-exposes-childrens-personal-data-across-four-schools/242811*
-- *Zaobao — 学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄 (10 November 2026): Chinese-language report confirming same data categories. https://www.zaobao.com.sg*
-- *8world — 新翔学校订餐应用遭入侵 四所学校的学生信息外泄 (11 November 2026): confirms FAS status, concession card numbers, parent/guardian emails. https://www.8world.com*
-- *Nestia / Goody Feed — Tappee Data Breach Exposes Student Details at Four Singapore Schools (11 November 2026): SATS disclosed on Tuesday 10 November; app offline; schools handling orders directly; PDPC investigating; CSA contacted SATS. https://news.nestia.com/detail/Tappee-Data-Breach-Exposes-Student-Details-at-Four-Singapore-Schools/14222688*
+- _CNA — School meal ordering app Tappee hit by cybersecurity incident, says SATS; four schools affected (10 November 2026): SATS statement; no banking/credit card or student ID documents compromised; app did not collect them; four schools affected. https://www.channelnewsasia.com/singapore/tappee-school-meal-ordering-app-cybersecurity-incident-sats-four-schools-affected-_ (URL truncated in source)*
+- _The Straits Times — Meal ordering app Tappee suffers cyberbreach, says SATS; four schools affected (10 November 2026): malicious access by unauthorised external party; CSA contacted SATS to offer assistance. https://www.straitstimes.com/singapore/tappee-meal-ordering-app-cyberbreach-sats-four-schools-affected_
+- _Malay Mail — Cyberattack on Singapore school meal app exposes children’s personal data across four schools (11 November 2026): full data tier breakdown including allergy profiles, height, weight, caloric intake; FAS status; concession card numbers; Serial Multivision as third-party vendor; PDPC investigating; SATS withholding school names. https://www.malaymail.com/news/singapore/2026/11/11/cyberattack-on-singapore-school-meal-app-exposes-childrens-personal-data-across-four-schools/242811_
+- _Zaobao — 学校订餐应用Tappee遭恶意入侵 四所学校学生信息外泄 (10 November 2026): Chinese-language report confirming same data categories. https://www.zaobao.com.sg_
+- _8world — 新翔学校订餐应用遭入侵 四所学校的学生信息外泄 (11 November 2026): confirms FAS status, concession card numbers, parent/guardian emails. https://www.8world.com_
+- _Nestia / Goody Feed — Tappee Data Breach Exposes Student Details at Four Singapore Schools (11 November 2026): SATS disclosed on Tuesday 10 November; app offline; schools handling orders directly; PDPC investigating; CSA contacted SATS. https://news.nestia.com/detail/Tappee-Data-Breach-Exposes-Student-Details-at-Four-Singapore-Schools/14222688_
 
 </details>
 

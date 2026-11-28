@@ -1,3 +1,4 @@
+// /home/lim/PrepViVo/my-dev-blog/astro-paper.config.ts
 import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({

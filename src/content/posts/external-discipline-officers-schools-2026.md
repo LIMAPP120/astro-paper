@@ -9,7 +9,7 @@ pubDatetime: 2026-11-02T09:15:00Z
 <details>
 <summary>Sources</summary>
 
-- **Source:** The Straits Times — *At least 20 S’pore schools hire external manpower to help with student discipline and management* (1 November 2026); Arya News Agency — same story, syndicated (2 November 2026); CNA — *More funding for manpower, easier reporting channels to tackle school bullying* (15 April 2026); MOE — *MOE’s Approach to Address Hurtful Behaviours and Bullying* and *MOE and schools* (last updated 30 October 2026)
+- **Source:** The Straits Times — _At least 20 S’pore schools hire external manpower to help with student discipline and management_ (1 November 2026); Arya News Agency — same story, syndicated (2 November 2026); CNA — _More funding for manpower, easier reporting channels to tackle school bullying_ (15 April 2026); MOE — _MOE’s Approach to Address Hurtful Behaviours and Bullying_ and _MOE and schools_ (last updated 30 October 2026)
 - **Reading time:** ~4 min
 
 </details>
@@ -19,11 +19,16 @@ pubDatetime: 2026-11-02T09:15:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![MOE's Comprehensive Action Review Against Bullying](/images/moeantibully.webp)
+
+**[MOE's Comprehensive Action Review Against Bullying](https://www.moe.gov.sg/news/press-releases/20260415-recommendations-from-moes-comprehensive-action-review-against-bullying)**
 
 ### Discipline Support Officers: What They Do, Which Schools Have Them, and What It Means for Your Child
 
-At least **20 Singapore schools** have sought **external discipline support officers** to start work in the **second half of 2026**, according to checks by *The Straits Times* on the government procurement portal **GeBIZ**. The officers come from **outside the Ministry of Education**, and most positions are titled **discipline support officer**, with others called **discipline aide** or **discipline and investigation assistant**. Several schools stated a preference for applicants with **uniformed services experience** — the **Singapore Armed Forces, Singapore Police Force or Singapore Prison Service**. Most asked for **full-time deployment during school terms for at least a year, extendable by another year**.
+At least **20 Singapore schools** have sought **external discipline support officers** to start work in the **second half of 2026**, according to checks by _The Straits Times_ on the government procurement portal **GeBIZ**. The officers come from **outside the Ministry of Education**, and most positions are titled **discipline support officer**, with others called **discipline aide** or **discipline and investigation assistant**. Several schools stated a preference for applicants with **uniformed services experience** — the **Singapore Armed Forces, Singapore Police Force or Singapore Prison Service**. Most asked for **full-time deployment during school terms for at least a year, extendable by another year**.
 
 **One confirmed primary school is on the list**
 
@@ -53,7 +58,12 @@ Three points. First, **if your child’s school has an officer, expect a differe
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![MOE's Comprehensive Action Review Against Bullying](/images/moeantibully.webp)
+
+**[MOE's Comprehensive Action Review Against Bullying](https://www.moe.gov.sg/news/press-releases/20260415-recommendations-from-moes-comprehensive-action-review-against-bullying)**
 
 ### 纪律支援人员：他们做什么、哪些学校有，以及对你的孩子意味着什么
 
@@ -87,11 +97,16 @@ Three points. First, **if your child’s school has an officer, expect a differe
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![MOE's Comprehensive Action Review Against Bullying](/images/moeantibully.webp)
+
+**[MOE's Comprehensive Action Review Against Bullying](https://www.moe.gov.sg/news/press-releases/20260415-recommendations-from-moes-comprehensive-action-review-against-bullying)**
 
 ### Pegawai Sokongan Disiplin: Apa Yang Mereka Lakukan, Sekolah Mana Yang Ada, dan Apa Maknanya untuk Anak Anda
 
-Sekurang-kurangnya **20 sekolah Singapura** telah mendapatkan **pegawai sokongan disiplin luaran** untuk mula bertugas pada **separuh kedua 2026**, menurut semakan *The Straits Times* di portal perolehan kerajaan **GeBIZ**. Pegawai itu datang dari **luar Kementerian Pendidikan**, dan kebanyakan jawatan bergelar **pegawai sokongan disiplin**, manakala yang lain dipanggil **pembantu disiplin** atau **pembantu disiplin dan siasatan**. Beberapa sekolah menyatakan keutamaan kepada pemohon dengan **pengalaman perkhidmatan beruniform** — **Angkatan Bersenjata Singapura, Pasukan Polis Singapura atau Perkhidmatan Penjara Singapura**. Kebanyakan meminta **penempatan sepenuh masa sepanjang penggal persekolahan sekurang-kurangnya setahun, boleh dilanjutkan setahun lagi**.
+Sekurang-kurangnya **20 sekolah Singapura** telah mendapatkan **pegawai sokongan disiplin luaran** untuk mula bertugas pada **separuh kedua 2026**, menurut semakan _The Straits Times_ di portal perolehan kerajaan **GeBIZ**. Pegawai itu datang dari **luar Kementerian Pendidikan**, dan kebanyakan jawatan bergelar **pegawai sokongan disiplin**, manakala yang lain dipanggil **pembantu disiplin** atau **pembantu disiplin dan siasatan**. Beberapa sekolah menyatakan keutamaan kepada pemohon dengan **pengalaman perkhidmatan beruniform** — **Angkatan Bersenjata Singapura, Pasukan Polis Singapura atau Perkhidmatan Penjara Singapura**. Kebanyakan meminta **penempatan sepenuh masa sepanjang penggal persekolahan sekurang-kurangnya setahun, boleh dilanjutkan setahun lagi**.
 
 **Satu sekolah rendah disahkan dalam senarai**
 
@@ -121,11 +136,16 @@ Pertama, **jika sekolah anak anda mempunyai pegawai sedemikian, jangkakan respon
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![MOE's Comprehensive Action Review Against Bullying](/images/moeantibully.webp)
+
+**[MOE's Comprehensive Action Review Against Bullying](https://www.moe.gov.sg/news/press-releases/20260415-recommendations-from-moes-comprehensive-action-review-against-bullying)**
 
 ### ஒழுக்க ஆதரவு அதிகாரிகள்: அவர்கள் என்ன செய்கிறார்கள், எந்தப் பள்ளிகளில் உள்ளனர், உங்கள் குழந்தைக்கு என்ன அர்த்தம்
 
-அரசாங்கக் கொள்முதல் போர்ட்டலான **GeBIZ**-இல் *The Straits Times* நடத்திய சரிபார்ப்பின்படி, குறைந்தது **20 சிங்கப்பூர் பள்ளிகள்** **2026-இன் இரண்டாம் பாதியில்** பணியாற்ற **வெளி ஒழுக்க ஆதரவு அதிகாரிகளை** நாடியுள்ளன. இந்த அதிகாரிகள் **கல்வி அமைச்சுக்கு வெளியே** இருந்து வருகிறார்கள், பெரும்பாலான பதவிகள் **ஒழுக்க ஆதரவு அதிகாரி** என்று அழைக்கப்படுகின்றன, மற்றவை **ஒழுக்க உதவியாளர்** அல்லது **ஒழுக்கம் மற்றும் விசாரணை உதவியாளர்** என்று அழைக்கப்படுகின்றன. பல பள்ளிகள் **சீருடைச் சேவை அனுபவம்** உள்ள விண்ணப்பதாரர்களுக்கு முன்னுரிமை தெரிவித்தன — **சிங்கப்பூர் ஆயுதப்படை, சிங்கப்பூர் காவல் படை அல்லது சிங்கப்பூர் சிறைச் சேவை**. பெரும்பாலானவை **பள்ளிப் பாடக் காலங்களில் குறைந்தது ஒரு வருடம் முழுநேரப் பணி, மேலும் ஒரு வருடம் நீட்டிக்கக்கூடியது** என்று கேட்டுள்ளன.
+அரசாங்கக் கொள்முதல் போர்ட்டலான **GeBIZ**-இல் _The Straits Times_ நடத்திய சரிபார்ப்பின்படி, குறைந்தது **20 சிங்கப்பூர் பள்ளிகள்** **2026-இன் இரண்டாம் பாதியில்** பணியாற்ற **வெளி ஒழுக்க ஆதரவு அதிகாரிகளை** நாடியுள்ளன. இந்த அதிகாரிகள் **கல்வி அமைச்சுக்கு வெளியே** இருந்து வருகிறார்கள், பெரும்பாலான பதவிகள் **ஒழுக்க ஆதரவு அதிகாரி** என்று அழைக்கப்படுகின்றன, மற்றவை **ஒழுக்க உதவியாளர்** அல்லது **ஒழுக்கம் மற்றும் விசாரணை உதவியாளர்** என்று அழைக்கப்படுகின்றன. பல பள்ளிகள் **சீருடைச் சேவை அனுபவம்** உள்ள விண்ணப்பதாரர்களுக்கு முன்னுரிமை தெரிவித்தன — **சிங்கப்பூர் ஆயுதப்படை, சிங்கப்பூர் காவல் படை அல்லது சிங்கப்பூர் சிறைச் சேவை**. பெரும்பாலானவை **பள்ளிப் பாடக் காலங்களில் குறைந்தது ஒரு வருடம் முழுநேரப் பணி, மேலும் ஒரு வருடம் நீட்டிக்கக்கூடியது** என்று கேட்டுள்ளன.
 
 **பட்டியலில் ஒரு உறுதிப்படுத்தப்பட்ட தொடக்கப்பள்ளி**
 
@@ -158,11 +178,11 @@ Pertama, **jika sekolah anak anda mempunyai pegawai sedemikian, jangkakan respon
 <details>
 <summary>Sources</summary>
 
-- *The Straits Times — At least 20 S’pore schools hire external manpower to help with student discipline and management (1 November 2026): 20+ schools sought officers for second half 2026 via GeBIZ; Sembawang Primary School named; POLWEL supplies to 15+ schools; MOE funding; bullying review announced April 2026; St Andrew’s School (Secondary) head of discipline Prinya Lovajana quoted; online reporting from 2027; enhanced offence management system by 2028. https://www.straitstimes.com/singapore/parenting-education/at-least-20-spore-schools-hire-external-manpower-to-help-with-student-discipline-and-management*
-- *Arya News Agency — At least 20 Singapore schools hire external manpower to help with student discipline and management (2 November 2026): syndicated version of the ST report with same details. https://www.aryanews.com/en/News/120261102071812148/t-least-20-ingapore-schools-hire-external-manpower-to-help-with-student-discipline-and-management*
-- *CNA — More funding for manpower, easier reporting channels to tackle school bullying (15 April 2026): additional needs-based funding for youth workers, pastoral care officers and parent liaison officers. https://www.channelnewsasia.com/singapore/school-bullying-moe-funding-reporting-channels-5627086*
-- *MOE — MOE’s Approach to Address Hurtful Behaviours and Bullying (accessed November 2026): whole-school approach; immediate safety plans; thorough investigations; restorative and disciplinary measures; stricter measures for serious misconduct; enhanced measures progressively from 2026. https://www.moe.gov.sg/education-in-sg/our-approach/addressing-bullying*
-- *MOE — MOE and schools (last updated 30 October 2026): tiered approach; detention, suspension, caning as last resort for boys; conduct grade adjustments; communication with parents throughout. https://www.moe.gov.sg/education-in-sg/our-approach/addressing-bullying/moe-and-schools*
+- _The Straits Times — At least 20 S’pore schools hire external manpower to help with student discipline and management (1 November 2026): 20+ schools sought officers for second half 2026 via GeBIZ; Sembawang Primary School named; POLWEL supplies to 15+ schools; MOE funding; bullying review announced April 2026; St Andrew’s School (Secondary) head of discipline Prinya Lovajana quoted; online reporting from 2027; enhanced offence management system by 2028. https://www.straitstimes.com/singapore/parenting-education/at-least-20-spore-schools-hire-external-manpower-to-help-with-student-discipline-and-management_
+- _Arya News Agency — At least 20 Singapore schools hire external manpower to help with student discipline and management (2 November 2026): syndicated version of the ST report with same details. https://www.aryanews.com/en/News/120261102071812148/t-least-20-ingapore-schools-hire-external-manpower-to-help-with-student-discipline-and-management_
+- _CNA — More funding for manpower, easier reporting channels to tackle school bullying (15 April 2026): additional needs-based funding for youth workers, pastoral care officers and parent liaison officers. https://www.channelnewsasia.com/singapore/school-bullying-moe-funding-reporting-channels-5627086_
+- _MOE — MOE’s Approach to Address Hurtful Behaviours and Bullying (accessed November 2026): whole-school approach; immediate safety plans; thorough investigations; restorative and disciplinary measures; stricter measures for serious misconduct; enhanced measures progressively from 2026. https://www.moe.gov.sg/education-in-sg/our-approach/addressing-bullying_
+- _MOE — MOE and schools (last updated 30 October 2026): tiered approach; detention, suspension, caning as last resort for boys; conduct grade adjustments; communication with parents throughout. https://www.moe.gov.sg/education-in-sg/our-approach/addressing-bullying/moe-and-schools_
 
 </details>
 

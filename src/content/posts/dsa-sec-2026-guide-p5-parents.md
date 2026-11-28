@@ -9,7 +9,7 @@ pubDatetime: 2026-11-04T09:30:00Z
 <details>
 <summary>Sources</summary>
 
-- **Source:** Ministry of Education (MOE) — *Direct School Admission for secondary schools (DSA-Sec)* (last updated 23 Oct 2026) and *DSA-Sec: Attend interviews or auditions — Selection outcomes* (last updated 24 Apr 2026); MOE — *Start of 2026 Direct School Admission Exercises & ITE and Polytechnic Early Admissions Exercise* (5 May 2026); Bendemeer Primary School — *2026 Direct School Admission for Secondary Schools*; Boon Lay Secondary School — *2026 Direct School Admission*; KiasuParents — *DSA 2026 Open House Dates* (31 Mar 2026); One2Tuition — *Secondary School Open House 2026 Season* (27 Mar 2026)
+- **Source:** Ministry of Education (MOE) — _Direct School Admission for secondary schools (DSA-Sec)_ (last updated 23 Oct 2026) and _DSA-Sec: Attend interviews or auditions — Selection outcomes_ (last updated 24 Apr 2026); MOE — _Start of 2026 Direct School Admission Exercises & ITE and Polytechnic Early Admissions Exercise_ (5 May 2026); Bendemeer Primary School — _2026 Direct School Admission for Secondary Schools_; Boon Lay Secondary School — _2026 Direct School Admission_; KiasuParents — _DSA 2026 Open House Dates_ (31 Mar 2026); One2Tuition — _Secondary School Open House 2026 Season_ (27 Mar 2026)
 - **Reading time:** ~4 min
 
 </details>
@@ -19,7 +19,12 @@ pubDatetime: 2026-11-04T09:30:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![MOE DSA Webpage](/images/dsa.webp)
+
+**[MOE DSA Webpage](https://www.moe.gov.sg/secondary/dsa)**
 
 ### DSA-Sec 2026: 2 June Was the Deadline, 28 August Was the Outcome — and 23 October Closed the Door on Regret
 
@@ -29,11 +34,11 @@ The 2026 Direct School Admission exercise for Secondary Schools (DSA-Sec) ran it
 
 MOE defines the outcomes precisely, and the distinction matters more than most parents realise:
 
-| Outcome | What it means | What the child must still do |
-|---------|---------------|------------------------------|
-| **Confirmed Offer** | A **reserved place** in the secondary school | Choose the school in October **and achieve a PSLE score that qualifies for a Posting Group the school offers**. If the school offers only Posting Group 3, the child needs a PSLE score of **4–22** |
-| **Wait List** | A place **may** open up if confirmed-offer students decline | Same two conditions. **About half of wait-listed students were eventually given a place** in previous years |
-| **Unsuccessful** | No DSA place | Must take part in **S1 Posting** if eligible |
+| Outcome             | What it means                                               | What the child must still do                                                                                                                                                                        |
+| ------------------- | ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Confirmed Offer** | A **reserved place** in the secondary school                | Choose the school in October **and achieve a PSLE score that qualifies for a Posting Group the school offers**. If the school offers only Posting Group 3, the child needs a PSLE score of **4–22** |
+| **Wait List**       | A place **may** open up if confirmed-offer students decline | Same two conditions. **About half of wait-listed students were eventually given a place** in previous years                                                                                         |
+| **Unsuccessful**    | No DSA place                                                | Must take part in **S1 Posting** if eligible                                                                                                                                                        |
 
 **The commitment clause that parents underestimate**
 
@@ -62,7 +67,12 @@ Do not treat DSA as a backdoor that bypasses the PSLE. Every confirmed offer is 
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![MOE DSA Webpage](/images/dsa.webp)
+
+**[MOE DSA Webpage](https://www.moe.gov.sg/secondary/dsa)**
 
 ### 2026年DSA-Sec：6月2日截止、8月28日出结果、10月23日关上后悔的门
 
@@ -72,11 +82,11 @@ Do not treat DSA as a backdoor that bypasses the PSLE. Every confirmed offer is 
 
 教育部对结果的定义很精确，其中的区别比多数家长意识到的更重要：
 
-| 结果 | 含义 | 孩子仍须做什么 |
-|------|------|----------------|
-| **确认录取** | 在该中学获得**保留学额** | 10月选择该校，**并取得符合该校所提供Posting Group的PSLE积分**。若学校只提供Posting Group 3，孩子需要**4–22分** |
-| **候补名单** | 若确认录取的学生放弃，**可能**出现学额 | 同样两个条件。往年**约半数候补学生最终获得学额** |
-| **未成功** | 未获DSA学额 | 若符合资格，须参加**S1分配** |
+| 结果         | 含义                                   | 孩子仍须做什么                                                                                                 |
+| ------------ | -------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **确认录取** | 在该中学获得**保留学额**               | 10月选择该校，**并取得符合该校所提供Posting Group的PSLE积分**。若学校只提供Posting Group 3，孩子需要**4–22分** |
+| **候补名单** | 若确认录取的学生放弃，**可能**出现学额 | 同样两个条件。往年**约半数候补学生最终获得学额**                                                               |
+| **未成功**   | 未获DSA学额                            | 若符合资格，须参加**S1分配**                                                                                   |
 
 **家长低估的承诺条款**
 
@@ -105,7 +115,12 @@ DSA不是体育专属通道。教育部列出**七大类**：
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![MOE DSA Webpage](/images/dsa.webp)
+
+**[MOE DSA Webpage](https://www.moe.gov.sg/secondary/dsa)**
 
 ### DSA-Sec 2026: 2 Jun Ialah Tarikh Tutup, 28 Ogos Ialah Keputusan — dan 23 Oktober Menutup Pintu Penyesalan
 
@@ -115,11 +130,11 @@ Latihan Direct School Admission untuk Sekolah Menengah (DSA-Sec) 2026 menjalani 
 
 MOE mentakrifkan hasil dengan tepat, dan perbezaannya lebih penting daripada yang disedari kebanyakan ibu bapa:
 
-| Hasil | Maksudnya | Apa yang anak masih perlu lakukan |
-|-------|-----------|-----------------------------------|
-| **Tawaran Disahkan** | **Tempat terpelihara** di sekolah menengah | Pilih sekolah pada Oktober **dan capai skor PSLE yang layak untuk Posting Group yang ditawarkan sekolah**. Jika sekolah hanya menawarkan Posting Group 3, anak perlu skor PSLE **4–22** |
-| **Senarai Menunggu** | Tempat **mungkin** terbuka jika pelajar tawaran disahkan menolak | Dua syarat yang sama. **Kira-kira separuh pelajar senarai menunggu akhirnya diberi tempat** pada tahun-tahun sebelumnya |
-| **Tidak Berjaya** | Tiada tempat DSA | Mesti menyertai **S1 Posting** jika layak |
+| Hasil                | Maksudnya                                                        | Apa yang anak masih perlu lakukan                                                                                                                                                       |
+| -------------------- | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tawaran Disahkan** | **Tempat terpelihara** di sekolah menengah                       | Pilih sekolah pada Oktober **dan capai skor PSLE yang layak untuk Posting Group yang ditawarkan sekolah**. Jika sekolah hanya menawarkan Posting Group 3, anak perlu skor PSLE **4–22** |
+| **Senarai Menunggu** | Tempat **mungkin** terbuka jika pelajar tawaran disahkan menolak | Dua syarat yang sama. **Kira-kira separuh pelajar senarai menunggu akhirnya diberi tempat** pada tahun-tahun sebelumnya                                                                 |
+| **Tidak Berjaya**    | Tiada tempat DSA                                                 | Mesti menyertai **S1 Posting** jika layak                                                                                                                                               |
 
 **Klausa komitmen yang dipandang rendah ibu bapa**
 
@@ -148,7 +163,12 @@ Jangan anggap DSA sebagai pintu belakang yang memintas PSLE. Setiap tawaran disa
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![MOE DSA Webpage](/images/dsa.webp)
+
+**[MOE DSA Webpage](https://www.moe.gov.sg/secondary/dsa)**
 
 ### DSA-Sec 2026: ஜூன் 2 கடைசி தேதி, ஆகஸ்ட் 28 முடிவு — அக்டோபர் 23 வருத்தத்தின் கதவை மூடியது
 
@@ -158,11 +178,11 @@ Jangan anggap DSA sebagai pintu belakang yang memintas PSLE. Setiap tawaran disa
 
 MOE முடிவுகளைத் துல்லியமாக வரையறுக்கிறது, மேலும் வேறுபாடு பெரும்பாலான பெற்றோர் உணர்வதை விட முக்கியமானது:
 
-| முடிவு | பொருள் | குழந்தை இன்னும் செய்ய வேண்டியது |
-|--------|--------|-----------------------------------|
-| **உறுதிப்படுத்தப்பட்ட சலுகை** | இடைநிலைப் பள்ளியில் **ஒதுக்கப்பட்ட இடம்** | அக்டோபரில் பள்ளியைத் தேர்ந்தெடுக்க வேண்டும் **மற்றும் பள்ளி வழங்கும் Posting Group-க்குத் தகுதியான PSLE மதிப்பெண்ணைப் பெற வேண்டும்**. பள்ளி Posting Group 3-ஐ மட்டும் வழங்கினால், குழந்தைக்கு PSLE மதிப்பெண் **4–22** தேவை |
-| **காத்திருப்புப் பட்டியல்** | உறுதிப்படுத்தப்பட்ட சலுகை மாணவர்கள் மறுத்தால் இடம் **கிடைக்கலாம்** | அதே இரண்டு நிபந்தனைகள். முந்தைய ஆண்டுகளில் **காத்திருப்புப் பட்டியல் மாணவர்களில் சுமார் பாதி பேருக்கு** இறுதியில் இடம் வழங்கப்பட்டது |
-| **வெற்றியடையவில்லை** | DSA இடம் இல்லை | தகுதியிருந்தால் **S1 Posting-இல்** பங்கேற்க வேண்டும் |
+| முடிவு                        | பொருள்                                                             | குழந்தை இன்னும் செய்ய வேண்டியது                                                                                                                                                                                            |
+| ----------------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **உறுதிப்படுத்தப்பட்ட சலுகை** | இடைநிலைப் பள்ளியில் **ஒதுக்கப்பட்ட இடம்**                          | அக்டோபரில் பள்ளியைத் தேர்ந்தெடுக்க வேண்டும் **மற்றும் பள்ளி வழங்கும் Posting Group-க்குத் தகுதியான PSLE மதிப்பெண்ணைப் பெற வேண்டும்**. பள்ளி Posting Group 3-ஐ மட்டும் வழங்கினால், குழந்தைக்கு PSLE மதிப்பெண் **4–22** தேவை |
+| **காத்திருப்புப் பட்டியல்**   | உறுதிப்படுத்தப்பட்ட சலுகை மாணவர்கள் மறுத்தால் இடம் **கிடைக்கலாம்** | அதே இரண்டு நிபந்தனைகள். முந்தைய ஆண்டுகளில் **காத்திருப்புப் பட்டியல் மாணவர்களில் சுமார் பாதி பேருக்கு** இறுதியில் இடம் வழங்கப்பட்டது                                                                                       |
+| **வெற்றியடையவில்லை**          | DSA இடம் இல்லை                                                     | தகுதியிருந்தால் **S1 Posting-இல்** பங்கேற்க வேண்டும்                                                                                                                                                                       |
 
 **பெற்றோர் குறைவாக மதிப்பிடும் உறுதிமொழிப் பிரிவு**
 
@@ -193,13 +213,13 @@ DSA-ஐ PSLE-ஐத் தவிர்க்கும் பின்கதவ�
 <details>
 <summary>Sources</summary>
 
-- *MOE — Direct School Admission for secondary schools (DSA-Sec) (last updated 23 Oct 2026): application 6 May–2 Jun 2026; outcomes by 28 Aug 2026; up to 3 preferences by 23 Oct 2026; seven talent categories; commitment clause (no S1 Posting choices, no transfer after PSLE results). https://www.moe.gov.sg/secondary/dsa*
-- *MOE — DSA-Sec: Attend interviews, auditions or trials — Selection outcomes (last updated 24 Apr 2026): Confirmed Offer, Wait List, Unsuccessful; Posting Group PSLE score example (4–22 for PG3); about half of wait-listed students eventually placed; preferences 19–23 Oct 2026. https://www.moe.gov.sg/secondary/dsa/selection/outcomes*
-- *MOE — Start of 2026 Direct School Admission Exercises & ITE and Polytechnic Early Admissions Exercise (5 May 2026): DSA-Sec applications from 6 May 2026, 11am to 2 June 2026, 4.30pm. https://www.moe.gov.sg*
-- *Bendemeer Primary School — 2026 Direct School Admission for Secondary Schools: school websites updated with timeline and criteria from 5 May 2026; outcome by 28 Aug 2026.*
-- *Boon Lay Secondary School — 2026 Direct School Admission: selection 29 Jun–16 Aug 2026; outcome notification 17–28 Aug 2026.*
-- *KiasuParents — DSA 2026 Open House Dates (31 Mar 2026): March–May 2026 open house cluster.*
-- *One2Tuition — Secondary School Open House 2026 Season (27 Mar 2026): March–May 2026 open houses.*
+- _MOE — Direct School Admission for secondary schools (DSA-Sec) (last updated 23 Oct 2026): application 6 May–2 Jun 2026; outcomes by 28 Aug 2026; up to 3 preferences by 23 Oct 2026; seven talent categories; commitment clause (no S1 Posting choices, no transfer after PSLE results). https://www.moe.gov.sg/secondary/dsa_
+- _MOE — DSA-Sec: Attend interviews, auditions or trials — Selection outcomes (last updated 24 Apr 2026): Confirmed Offer, Wait List, Unsuccessful; Posting Group PSLE score example (4–22 for PG3); about half of wait-listed students eventually placed; preferences 19–23 Oct 2026. https://www.moe.gov.sg/secondary/dsa/selection/outcomes_
+- _MOE — Start of 2026 Direct School Admission Exercises & ITE and Polytechnic Early Admissions Exercise (5 May 2026): DSA-Sec applications from 6 May 2026, 11am to 2 June 2026, 4.30pm. https://www.moe.gov.sg_
+- _Bendemeer Primary School — 2026 Direct School Admission for Secondary Schools: school websites updated with timeline and criteria from 5 May 2026; outcome by 28 Aug 2026._
+- _Boon Lay Secondary School — 2026 Direct School Admission: selection 29 Jun–16 Aug 2026; outcome notification 17–28 Aug 2026._
+- _KiasuParents — DSA 2026 Open House Dates (31 Mar 2026): March–May 2026 open house cluster._
+- _One2Tuition — Secondary School Open House 2026 Season (27 Mar 2026): March–May 2026 open houses._
 
 </details>
 

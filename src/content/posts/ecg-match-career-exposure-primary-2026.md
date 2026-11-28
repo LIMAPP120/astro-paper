@@ -9,7 +9,7 @@ pubDatetime: 2026-11-08T08:00:00Z
 <details>
 <summary>Sources</summary>
 
-- **Source:** CNA — *Singapore students to get more career exposure through new MOE platform* (11 November 2026); The Straits Times — *Broader career exposure for students as MOE targets 2,000 industry partners by 2027* (11 November 2026); Zaobao — *教育部推出全新数码平台 学生有更多机会接触不同职业* (11 November 2026); 8world — *教育部新平台助学校和企业配对 为学生提供更多业界学习机会* (11 November 2026); Nestia / Goody Feed — *Broader career exposure for students as MOE targets 2,000 industry partners by 2027* (11 November 2026); MOE — *Frequently asked questions (FAQ)* (29 January 2026) and *Education and Career Guidance* (7 September 2026)
+- **Source:** CNA — _Singapore students to get more career exposure through new MOE platform_ (11 November 2026); The Straits Times — _Broader career exposure for students as MOE targets 2,000 industry partners by 2027_ (11 November 2026); Zaobao — _教育部推出全新数码平台 学生有更多机会接触不同职业_ (11 November 2026); 8world — _教育部新平台助学校和企业配对 为学生提供更多业界学习机会_ (11 November 2026); Nestia / Goody Feed — _Broader career exposure for students as MOE targets 2,000 industry partners by 2027_ (11 November 2026); MOE — _Frequently asked questions (FAQ)_ (29 January 2026) and _Education and Career Guidance_ (7 September 2026)
 - **Reading time:** ~3 min
 
 </details>
@@ -19,7 +19,12 @@ pubDatetime: 2026-11-08T08:00:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![MOE Education and Career Guidance (ECG) Match](/images/ecg.webp)
+
+**[MOE Education and Career Guidance (ECG) Match](https://www.moe.gov.sg/news/press-releases/20261111-moe-launches-new-digital-platform-to-increase-access-to-more-careers-for-all-schools)**
 
 ### ECG Match: The Platform That Puts a Land Surveyor in Your Child’s Maths Lesson — and the Free Portal P5 Parents Never Open
 
@@ -46,7 +51,12 @@ Three steps. First, **ask your child’s form teacher whether ECG Match partners
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![MOE Education and Career Guidance (ECG) Match](/images/ecg.webp)
+
+**[MOE Education and Career Guidance (ECG) Match](https://www.moe.gov.sg/news/press-releases/20261111-moe-launches-new-digital-platform-to-increase-access-to-more-careers-for-all-schools)**
 
 ### ECG Match：把土地测量师带进孩子的数学课——以及小五家长从未打开过的免费平台
 
@@ -73,7 +83,12 @@ ECG Match是一个**配对工具**，不是课程。学校注明感兴趣的**�
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![MOE Education and Career Guidance (ECG) Match](/images/ecg.webp)
+
+**[MOE Education and Career Guidance (ECG) Match](https://www.moe.gov.sg/news/press-releases/20261111-moe-launches-new-digital-platform-to-increase-access-to-more-careers-for-all-schools)**
 
 ### ECG Match: Platform yang Membawa Juruukur Tanah ke Dalam Kelas Matematik Anak Anda — dan Portal Percuma yang Ibu Bapa P5 Tidak Pernah Buka
 
@@ -100,7 +115,12 @@ Tiga langkah. Pertama, **tanya guru kelas anak anda sama ada rakan ECG Match tel
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![MOE Education and Career Guidance (ECG) Match](/images/ecg.webp)
+
+**[MOE Education and Career Guidance (ECG) Match](https://www.moe.gov.sg/news/press-releases/20261111-moe-launches-new-digital-platform-to-increase-access-to-more-careers-for-all-schools)**
 
 ### ECG Match: உங்கள் குழந்தையின் கணிதப் பாடத்தில் நில அளவையாளரைக் கொண்டுவரும் தளம் — மற்றும் P5 பெற்றோர் ஒருபோதும் திறக்காத இலவச போர்ட்டல்
 
@@ -130,15 +150,15 @@ ECG Match-இலிருந்து தனித்தனியாக, MOE அ
 <details>
 <summary>Sources</summary>
 
-- *CNA — Singapore students to get more career exposure through new MOE platform (11 November 2026): new platform on SkillsFuture website; 700 industry partners, up from 200 last year; primary to pre-university levels. https://www.channelnewsasia.com/watch/singapore-students-get-more-career-exposure-through-new-moe-platform-6543336*
-- *The Straits Times — Broader career exposure for students as MOE targets 2,000 industry partners by 2027 (11 November 2026): ECG Match; career talks, learning journeys, work exposure; target 2,000 partners by 2027. https://www.straitstimes.com/singapore/parenting-education/broader-career-exposure-for-students-as-moe-targets-2000-industry-partners-by-2027*
-- *Zaobao — 教育部推出全新数码平台 学生有更多机会接触不同职业 (11 November 2026): ECG Match launched by Minister Desmond Lee at MOE school-industry partnership appreciation event; 200 partners at launch last year, 700 now, target 2,000 by 2027; schools indicate industry types; partners indicate willingness and availability; land surveyor in maths class example; Bedok Green Primary and Yan Eng Seng Primary partnerships with Singapore Agro-Food Enterprises Federation. https://www.zaobao.com/news/singapore/story20261111-9983199*
-- *8world — 教育部新平台助学校和企业配对 为学生提供更多业界学习机会 (11 November 2026): ECG Match on SkillsFuture website; 700 partners; primary to pre-university. https://www.8world.com/singapore/moe-ecg-match-platform-3008851*
-- *Nestia / Goody Feed — Broader career exposure for students as MOE targets 2,000 industry partners by 2027 (11 November 2026): ECG Match; started with 200 partners; target 2,000 by 2027. https://news.nestia.com/detail/Broader-career-exposure-for-students-as-MOE-targets-2000-industry-partners-by-2027/14217888*
-- *MOE — Frequently asked questions (FAQ) (29 January 2026): MySkillsFuture Student Portal account automatically created for all Primary 5–6, Secondary and Pre-University students. https://www.moe.gov.sg/primary/transfers/faq*
-- *MOE — Education and Career Guidance (7 September 2026): ECG overview and resources. https://www.moe.gov.sg/education-in-sg/our-programmes/education-and-career-guidance*
-- *Tampines Primary School — Educational & Career Guidance (11 June 2026): P5 and P6 students explore MySkillsFuture student portal during Form Teacher Guidance Periods to develop self-awareness and learn about occupations. https://www.tampinespri.moe.edu.sg*
-- *Pei Hwa Presbyterian Primary School — Educational and Career Guidance (ECG) (25 September 2026): MySkillsFuture portal for P5 and P6 pupils as one-stop ECG portal for self-discovery and occupations. https://www.peihwapresbyterianpri.moe.edu.sg*
+- _CNA — Singapore students to get more career exposure through new MOE platform (11 November 2026): new platform on SkillsFuture website; 700 industry partners, up from 200 last year; primary to pre-university levels. https://www.channelnewsasia.com/watch/singapore-students-get-more-career-exposure-through-new-moe-platform-6543336_
+- _The Straits Times — Broader career exposure for students as MOE targets 2,000 industry partners by 2027 (11 November 2026): ECG Match; career talks, learning journeys, work exposure; target 2,000 partners by 2027. https://www.straitstimes.com/singapore/parenting-education/broader-career-exposure-for-students-as-moe-targets-2000-industry-partners-by-2027_
+- _Zaobao — 教育部推出全新数码平台 学生有更多机会接触不同职业 (11 November 2026): ECG Match launched by Minister Desmond Lee at MOE school-industry partnership appreciation event; 200 partners at launch last year, 700 now, target 2,000 by 2027; schools indicate industry types; partners indicate willingness and availability; land surveyor in maths class example; Bedok Green Primary and Yan Eng Seng Primary partnerships with Singapore Agro-Food Enterprises Federation. https://www.zaobao.com/news/singapore/story20261111-9983199_
+- _8world — 教育部新平台助学校和企业配对 为学生提供更多业界学习机会 (11 November 2026): ECG Match on SkillsFuture website; 700 partners; primary to pre-university. https://www.8world.com/singapore/moe-ecg-match-platform-3008851_
+- _Nestia / Goody Feed — Broader career exposure for students as MOE targets 2,000 industry partners by 2027 (11 November 2026): ECG Match; started with 200 partners; target 2,000 by 2027. https://news.nestia.com/detail/Broader-career-exposure-for-students-as-MOE-targets-2000-industry-partners-by-2027/14217888_
+- _MOE — Frequently asked questions (FAQ) (29 January 2026): MySkillsFuture Student Portal account automatically created for all Primary 5–6, Secondary and Pre-University students. https://www.moe.gov.sg/primary/transfers/faq_
+- _MOE — Education and Career Guidance (7 September 2026): ECG overview and resources. https://www.moe.gov.sg/education-in-sg/our-programmes/education-and-career-guidance_
+- _Tampines Primary School — Educational & Career Guidance (11 June 2026): P5 and P6 students explore MySkillsFuture student portal during Form Teacher Guidance Periods to develop self-awareness and learn about occupations. https://www.tampinespri.moe.edu.sg_
+- _Pei Hwa Presbyterian Primary School — Educational and Career Guidance (ECG) (25 September 2026): MySkillsFuture portal for P5 and P6 pupils as one-stop ECG portal for self-discovery and occupations. https://www.peihwapresbyterianpri.moe.edu.sg_
 
 </details>
 

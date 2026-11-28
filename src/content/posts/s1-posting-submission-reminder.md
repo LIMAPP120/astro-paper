@@ -69,7 +69,9 @@ That is **7 calendar days** from the release of PSLE results.
 
 **Method 1 — Online via the S1 Portal (recommended)**
 
-1. Go to the [MOE S1 Posting website](https://www.moe.gov.sg/secondary/s1-posting) and click **"Submit your child's choices"**, then **"Apply via S1 Portal"**.
+![S1 Posting - Submit School Choices Website](/images/s1posting.webp)
+
+1. Go to the [MOE S1 Posting website](https://www.moe.gov.sg/secondary/s1-posting/school-choices/submit-choices) and click **"Submit your child's choices"**, then **"Apply via S1 Portal"**.
 2. **Log in with Singpass**.
 3. **View your child's eligibility** — check the Posting Group, HMTL, Third Language, affiliation and any other eligibility shown.
 4. **Select up to 6 schools in order of preference.** You can use the dropdown or type the school name.
@@ -181,7 +183,9 @@ If you do not submit any school choices during the S1 submission period, your ch
 
 **方式一——通过 S1 门户在线提交（推荐）**
 
-1. 前往 [MOE S1 Posting 网站](https://www.moe.gov.sg/secondary/s1-posting)，点击 **“Submit your child's choices”**，再点 **“Apply via S1 Portal”**。
+![S1 Posting - Submit School Choices Website](/images/s1posting.webp)
+
+1. 前往 [MOE S1 Posting 网站](https://www.moe.gov.sg/secondary/s1-posting/school-choices/submit-choices)，点击 **“Submit your child's choices”**，再点 **“Apply via S1 Portal”**。
 2. **用 Singpass 登录**。
 3. **查看孩子的资格**——核对 Posting Group、HMTL、第三语言、附属学校资格及其他显示的资格。
 4. **按优先顺序选择最多6所学校。** 可用下拉菜单或输入学校名称。

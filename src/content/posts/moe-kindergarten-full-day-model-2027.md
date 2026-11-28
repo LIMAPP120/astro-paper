@@ -6,11 +6,10 @@ pubDatetime: 2026-11-10T11:20:00Z
 
 # MOE Kindergarten Goes Full-Day: 7am–7pm, S$665 Before Subsidies, and the Waitlist That Is Now the Only Door for 2027
 
-
 <details>
 <summary>Sources</summary>
 
-- **Source:** Ministry of Education (MOE) — *Full-Day Model for MOE Kindergartens* (press release, 28 October 2026); CNA — *All MOE kindergartens to provide full-day service by 2030; pilot in 2027* (28 October 2026); The Straits Times — *All MOE kindergartens to provide full-day programme by 2030; pilot to start at 2 centres in 2027* (28 October 2026); Zaobao — *教育部幼儿园明年起试行全日制服务 后年起逐步扩大至所有幼儿园* (28 October 2026); EdukateSingapore — *Rivervale Primary News 2026: MK 2027 Full-Day Pilot* (11 November 2026)
+- **Source:** Ministry of Education (MOE) — _Full-Day Model for MOE Kindergartens_ (press release, 28 October 2026); CNA — _All MOE kindergartens to provide full-day service by 2030; pilot in 2027_ (28 October 2026); The Straits Times — _All MOE kindergartens to provide full-day programme by 2030; pilot to start at 2 centres in 2027_ (28 October 2026); Zaobao — _教育部幼儿园明年起试行全日制服务 后年起逐步扩大至所有幼儿园_ (28 October 2026); EdukateSingapore — _Rivervale Primary News 2026: MK 2027 Full-Day Pilot_ (11 November 2026)
 - **Reading time:** ~4 min
 
 </details>
@@ -20,7 +19,12 @@ pubDatetime: 2026-11-10T11:20:00Z
 ---
 
 <a id="english"></a>
+
 ## English
+
+![MOE Kindergarten Website](/images/mk.webp)
+
+**[www.moe.gov.sg/preschool/moe-kindergarten](https://www.moe.gov.sg/preschool/moe-kindergarten)**
 
 ### The 7-to-7 Kindergarten: What MOE’s Full-Day Model Costs, Who Gets In, and Why It Is Not a P1 Shortcut
 
@@ -32,10 +36,10 @@ Today, an MK child attends a **four-hour K1 or K2 programme**, and a parent who 
 
 **The published fees — before and after subsidy**
 
-| Option | Singapore Citizen (before subsidy) | Singapore Citizen (after applicable subsidies) | Permanent Resident (before subsidy) |
-|--------|-----------------------------------|-----------------------------------------------|-------------------------------------|
-| **Full-day (7am–7pm)** | **S$665/month** | **S$3–S$425/month** | **S$735/month** |
-| **Half-day (7am–12.30pm)** | **S$310/month** | **S$1–S$160/month** | **S$320/month** |
+| Option                     | Singapore Citizen (before subsidy) | Singapore Citizen (after applicable subsidies) | Permanent Resident (before subsidy) |
+| -------------------------- | ---------------------------------- | ---------------------------------------------- | ----------------------------------- |
+| **Full-day (7am–7pm)**     | **S$665/month**                    | **S$3–S$425/month**                            | **S$735/month**                     |
+| **Half-day (7am–12.30pm)** | **S$310/month**                    | **S$1–S$160/month**                            | **S$320/month**                     |
 
 Source: MOE press release and Zaobao, 28 October 2026. The **out-of-pocket range depends on the family’s subsidy eligibility**, and the **half-day option is 7am–12.30pm**, not the old four-hour session.
 
@@ -54,7 +58,12 @@ Three steps. First, **check whether your child is in the 2027 K1 birth cohort** 
 ---
 
 <a id="chinese"></a>
+
 ## 中文
+
+![MOE Kindergarten Website](/images/mk.webp)
+
+**[www.moe.gov.sg/preschool/moe-kindergarten](https://www.moe.gov.sg/preschool/moe-kindergarten)**
 
 ### 早7点到晚7点的幼儿园：教育部全日制模式的费用、谁能进，以及为什么它不是小一捷径
 
@@ -66,10 +75,10 @@ Three steps. First, **check whether your child is in the 2027 K1 birth cohort** 
 
 **公布的收费——补贴前后**
 
-| 选项 | 新加坡公民（补贴前） | 新加坡公民（适用补贴后） | 永久居民（补贴前） |
-|------|---------------------|--------------------------|-------------------|
-| **全日制（早7点–晚7点）** | **每月S$665** | **每月S$3–S$425** | **每月S$735** |
-| **半日制（早7点–下午12点30分）** | **每月S$310** | **每月S$1–S$160** | **每月S$320** |
+| 选项                             | 新加坡公民（补贴前） | 新加坡公民（适用补贴后） | 永久居民（补贴前） |
+| -------------------------------- | -------------------- | ------------------------ | ------------------ |
+| **全日制（早7点–晚7点）**        | **每月S$665**        | **每月S$3–S$425**        | **每月S$735**      |
+| **半日制（早7点–下午12点30分）** | **每月S$310**        | **每月S$1–S$160**        | **每月S$320**      |
 
 来源：教育部新闻稿及《联合早报》，2026年10月28日。**自付范围取决于家庭符合的补贴资格**，且**半日制为早7点至下午12点30分**，不是旧的四小时时段。
 
@@ -88,7 +97,12 @@ Three steps. First, **check whether your child is in the 2027 K1 birth cohort** 
 ---
 
 <a id="malay"></a>
+
 ## Bahasa Melayu
+
+![MOE Kindergarten Website](/images/mk.webp)
+
+**[www.moe.gov.sg/preschool/moe-kindergarten](https://www.moe.gov.sg/preschool/moe-kindergarten)**
 
 ### Tadika 7 Hingga 7: Kos Model Sepenuh Hari MOE, Siapa Yang Masuk, dan Mengapa Ia Bukan Jalan Pintas ke P1
 
@@ -100,10 +114,10 @@ Hari ini, kanak-kanak MK menghadiri **program K1 atau K2 empat jam**, dan ibu ba
 
 **Yuran yang diterbitkan — sebelum dan selepas subsidi**
 
-| Pilihan | Warganegara Singapura (sebelum subsidi) | Warganegara Singapura (selepas subsidi berkenaan) | Penduduk Tetap (sebelum subsidi) |
-|---------|------------------------------------------|---------------------------------------------------|-----------------------------------|
-| **Sepenuh hari (7 pagi–7 malam)** | **S$665/bulan** | **S$3–S$425/bulan** | **S$735/bulan** |
-| **Separuh hari (7 pagi–12.30 tengah hari)** | **S$310/bulan** | **S$1–S$160/bulan** | **S$320/bulan** |
+| Pilihan                                     | Warganegara Singapura (sebelum subsidi) | Warganegara Singapura (selepas subsidi berkenaan) | Penduduk Tetap (sebelum subsidi) |
+| ------------------------------------------- | --------------------------------------- | ------------------------------------------------- | -------------------------------- |
+| **Sepenuh hari (7 pagi–7 malam)**           | **S$665/bulan**                         | **S$3–S$425/bulan**                               | **S$735/bulan**                  |
+| **Separuh hari (7 pagi–12.30 tengah hari)** | **S$310/bulan**                         | **S$1–S$160/bulan**                               | **S$320/bulan**                  |
 
 Sumber: Siaran akhbar MOE dan Zaobao, 28 Oktober 2026. **Julat bayaran sendiri bergantung pada kelayakan subsidi keluarga**, dan **pilihan separuh hari ialah 7 pagi–12.30 tengah hari**, bukan sesi empat jam lama.
 
@@ -122,7 +136,12 @@ Tiga langkah. Pertama, **semak sama ada anak anda dalam kohort lahir K1 2027** �
 ---
 
 <a id="tamil"></a>
+
 ## தமிழ்
+
+![MOE Kindergarten Website](/images/mk.webp)
+
+**[www.moe.gov.sg/preschool/moe-kindergarten](https://www.moe.gov.sg/preschool/moe-kindergarten)**
 
 ### காலை 7 முதல் இரவு 7 வரை பாலர் பள்ளி: MOE-இன் முழு நாள் மாதிரியின் கட்டணம், யார் சேரலாம், அது P1-க்கான குறுக்குவழி ஏன் அல்ல
 
@@ -134,10 +153,10 @@ Tiga langkah. Pertama, **semak sama ada anak anda dalam kohort lahir K1 2027** �
 
 **வெளியிடப்பட்ட கட்டணங்கள் — மானியத்திற்கு முன் மற்றும் பின்**
 
-| விருப்பம் | சிங்கப்பூர் குடிமகன் (மானியத்திற்கு முன்) | சிங்கப்பூர் குடிமகன் (பொருந்தும் மானியங்களுக்குப் பின்) | நிரந்தரவாசி (மானியத்திற்கு முன்) |
-|-----------|---------------------------------------------|----------------------------------------------------------|-----------------------------------|
-| **முழு நாள் (காலை 7–இரவு 7)** | **மாதம் S$665** | **மாதம் S$3–S$425** | **மாதம் S$735** |
-| **அரை நாள் (காலை 7–பிற்பகல் 12.30)** | **மாதம் S$310** | **மாதம் S$1–S$160** | **மாதம் S$320** |
+| விருப்பம்                            | சிங்கப்பூர் குடிமகன் (மானியத்திற்கு முன்) | சிங்கப்பூர் குடிமகன் (பொருந்தும் மானியங்களுக்குப் பின்) | நிரந்தரவாசி (மானியத்திற்கு முன்) |
+| ------------------------------------ | ----------------------------------------- | ------------------------------------------------------- | -------------------------------- |
+| **முழு நாள் (காலை 7–இரவு 7)**        | **மாதம் S$665**                           | **மாதம் S$3–S$425**                                     | **மாதம் S$735**                  |
+| **அரை நாள் (காலை 7–பிற்பகல் 12.30)** | **மாதம் S$310**                           | **மாதம் S$1–S$160**                                     | **மாதம் S$320**                  |
 
 ஆதாரம்: MOE செய்திக் குறிப்பு மற்றும் Zaobao, 2026 அக்டோபர் 28. **சொந்தச் செலவு வரம்பு குடும்பத்தின் மானியத் தகுதியைப் பொறுத்தது**, மேலும் **அரை நாள் விருப்பம் காலை 7–பிற்பகல் 12.30**, பழைய நான்கு மணி நேர அமர்வு அல்ல.
 
@@ -159,12 +178,12 @@ Tiga langkah. Pertama, **semak sama ada anak anda dalam kohort lahir K1 2027** �
 <details>
 <summary>Sources</summary>
 
-- *Ministry of Education (MOE) — Full-Day Model for MOE Kindergartens (press release, 28 October 2026): FDM pilot at MK@Rivervale and MK@West View in 2027; progressive rollout to all 56 MKs from 2028 to 2030; integrates learning, play and care into a single MOE-operated programme; 7am–7pm weekdays during school terms and holidays, excluding public holidays, designated MOE school holidays and centre closure days; MK Educators supported by MOE-hired MK Programme Officers; curriculum continues to prepare for P1; added Mother Tongue “Spotlight” play, outdoor play and holiday hands-on learning; list of FDM MKs shared at each year’s March MK Registration Exercise. https://www.moe.gov.sg/news/press-releases/20261028-full-day-model-for-moe-kindergartens*
-- *CNA — All MOE kindergartens to provide full-day service by 2030; pilot in 2027 (28 October 2026): pilot at two centres in 2027; learning, play and care under one roof with added focus on bilingualism; progressive rollout 2028–2030. https://www.channelnewsasia.com/singapore/moe-kindergartens-full-day-programme-pilot-children-6498441*
-- *The Straits Times — All MOE kindergartens to provide full-day programme by 2030; pilot to start at 2 centres in 2027 (28 October 2026): pilot at MK@Rivervale and MK@West View; rollout across all centres 2028–2030. https://www.straitstimes.com/singapore/parenting-education/all-moe-kindergartens-to-provide-full-day-care-by-2030-pilot-to-start-at-2-centres-in-2027*
-- *Zaobao — 教育部幼儿园明年起试行全日制服务 后年起逐步扩大至所有幼儿园 (28 October 2026): 2027 pilot at two MKs for children aged five to six; full-day SC fees S$665 before subsidy, S$3–S$425 after applicable subsidies; half-day S$310 before subsidy, S$1–S$160 after; PR full-day S$735, half-day S$320; progressive rollout 2028–2030. https://www.zaobao.com.sg*
-- *EdukateSingapore — Rivervale Primary News 2026: MK 2027 Full-Day Pilot, K1 Fees and Waitlist (11 November 2026): MK@Rivervale opens January 2027 with K1; 2027 K1 registration 23–31 March 2026, now closed; waitlist form available but does not guarantee a place; 2027 full-day 7am–7pm, half-day 7am–12.30pm; SC fees S$665 full-day / S$310 half-day before subsidy; PR S$735 / S$320; 2027 K1 cohort born 2 January 2022–1 January 2023; co-location with Rivervale Primary does not mean the primary school is new or moving; kindergarten and primary school are separate stages with different enrolment procedures. https://edukatesingapore.com/2026/11/11/rivervale-primary-school-latest-news-2026-mk-rivervale-full-day-pilot-waitlist/*
-- *MOE — MOE Kindergarten: general information on MK and KCare (accessed November 2026): 56 MKs; four-hour K1/K2 programme; KCare provided by external MOE-appointed operator. https://www.moe.gov.sg/preschool/moe-kindergarten*
+- _Ministry of Education (MOE) — Full-Day Model for MOE Kindergartens (press release, 28 October 2026): FDM pilot at MK@Rivervale and MK@West View in 2027; progressive rollout to all 56 MKs from 2028 to 2030; integrates learning, play and care into a single MOE-operated programme; 7am–7pm weekdays during school terms and holidays, excluding public holidays, designated MOE school holidays and centre closure days; MK Educators supported by MOE-hired MK Programme Officers; curriculum continues to prepare for P1; added Mother Tongue “Spotlight” play, outdoor play and holiday hands-on learning; list of FDM MKs shared at each year’s March MK Registration Exercise. https://www.moe.gov.sg/news/press-releases/20261028-full-day-model-for-moe-kindergartens_
+- _CNA — All MOE kindergartens to provide full-day service by 2030; pilot in 2027 (28 October 2026): pilot at two centres in 2027; learning, play and care under one roof with added focus on bilingualism; progressive rollout 2028–2030. https://www.channelnewsasia.com/singapore/moe-kindergartens-full-day-programme-pilot-children-6498441_
+- _The Straits Times — All MOE kindergartens to provide full-day programme by 2030; pilot to start at 2 centres in 2027 (28 October 2026): pilot at MK@Rivervale and MK@West View; rollout across all centres 2028–2030. https://www.straitstimes.com/singapore/parenting-education/all-moe-kindergartens-to-provide-full-day-care-by-2030-pilot-to-start-at-2-centres-in-2027_
+- _Zaobao — 教育部幼儿园明年起试行全日制服务 后年起逐步扩大至所有幼儿园 (28 October 2026): 2027 pilot at two MKs for children aged five to six; full-day SC fees S$665 before subsidy, S$3–S$425 after applicable subsidies; half-day S$310 before subsidy, S$1–S$160 after; PR full-day S$735, half-day S$320; progressive rollout 2028–2030. https://www.zaobao.com.sg_
+- _EdukateSingapore — Rivervale Primary News 2026: MK 2027 Full-Day Pilot, K1 Fees and Waitlist (11 November 2026): MK@Rivervale opens January 2027 with K1; 2027 K1 registration 23–31 March 2026, now closed; waitlist form available but does not guarantee a place; 2027 full-day 7am–7pm, half-day 7am–12.30pm; SC fees S$665 full-day / S$310 half-day before subsidy; PR S$735 / S$320; 2027 K1 cohort born 2 January 2022–1 January 2023; co-location with Rivervale Primary does not mean the primary school is new or moving; kindergarten and primary school are separate stages with different enrolment procedures. https://edukatesingapore.com/2026/11/11/rivervale-primary-school-latest-news-2026-mk-rivervale-full-day-pilot-waitlist/_
+- _MOE — MOE Kindergarten: general information on MK and KCare (accessed November 2026): 56 MKs; four-hour K1/K2 programme; KCare provided by external MOE-appointed operator. https://www.moe.gov.sg/preschool/moe-kindergarten_
 
 </details>
 

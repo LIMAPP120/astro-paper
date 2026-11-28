@@ -25,6 +25,8 @@ pubDatetime: 2026-11-25T16:00:00Z
 
 ### 🗺️ What the SchoolFinder does
 
+![MOE SchoolFinder Website](/images/schoolfinder.webp)
+
 The [SchoolFinder](https://www.moe.gov.sg/schoolfinder/secondary%20school) is your primary research tool before you submit your 6 S1 choices. It does two things:
 
 1.  It **filters** the list of all secondary schools down to only those that match your child's needs (location, subjects, CCAs, PSLE score).
@@ -111,6 +113,8 @@ If your child requires assistance, look for **Special Educational Needs Officers
 ## 中文
 
 ### 🗺️ SchoolFinder 是什么
+
+![MOE SchoolFinder Website](/images/schoolfinder.webp)
 
 [SchoolFinder](https://www.moe.gov.sg/schoolfinder/secondary%20school) 是你在提交 6 个中一选择之前的主要研究工具。它做两件事：
 

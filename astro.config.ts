@@ -23,6 +23,35 @@ import {
 } from "./src/utils/rehypeInlineToc";
 import config from "./astro-paper.config";
 
+// ✅ CUSTOM PLUGIN: Automatically prepends the base URL to absolute image paths
+function rehypeBaseUrl() {
+  const base = "/school-blog";
+  return (tree: any) => {
+    function traverse(node: any) {
+      if (
+        node.type === "element" &&
+        node.tagName === "img" &&
+        node.properties?.src
+      ) {
+        const src = node.properties.src;
+        // If path starts with '/' but not '//' and not already the base
+        if (
+          typeof src === "string" &&
+          src.startsWith("/") &&
+          !src.startsWith("//") &&
+          !src.startsWith(`${base}/`)
+        ) {
+          node.properties.src = `${base}${src}`;
+        }
+      }
+      if (node.children) {
+        node.children.forEach(traverse);
+      }
+    }
+    traverse(tree);
+  };
+}
+
 export default defineConfig({
   site: config.site.url,
   base: "/school-blog", // ✅ Crucial for resolving assets
@@ -48,6 +77,7 @@ export default defineConfig({
         rehypeInlineToc,
         rehypeCallouts,
         rehypeTableWrapper,
+        rehypeBaseUrl, // ✅ Added our automatic image path fixer here
       ],
     }),
     shikiConfig: {
